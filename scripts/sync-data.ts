@@ -1,5 +1,5 @@
 /**
- * Refreshes the committed data snapshots (data/github.json, data/leetcode.json).
+ * Refreshes the committed data snapshots (data/github.json, data/leetcode.json, data/pipeline.json).
  *
  * Run by .github/workflows/sync-data.yml every 6 hours, and locally with
  * `npm run sync:data`. The site serves live data first (ISR, hourly) and falls
@@ -13,6 +13,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchGitHub } from "../src/lib/integrations/github.ts";
 import { fetchLeetCode } from "../src/lib/integrations/leetcode.ts";
+import { fetchPipeline } from "../src/lib/integrations/pipeline.ts";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const site = JSON.parse(fs.readFileSync(path.join(root, "content/site.json"), "utf8"));
@@ -59,6 +60,18 @@ try {
 } catch (err) {
   failures++;
   console.error(`✖ LeetCode sync failed, keeping previous snapshot: ${(err as Error).message}`);
+}
+
+try {
+  const pl = await fetchPipeline(site.github.sourceRepo, { token: process.env.GITHUB_TOKEN || undefined });
+  // The sync run itself is in progress while this executes; leave it out of the snapshot.
+  pl.recent = pl.recent.filter((r) => r.state !== "running");
+  if (changed("pipeline.json", pl as unknown as Record<string, unknown>)) write("pipeline.json", pl);
+  else console.log("• pipeline.json unchanged");
+  console.log(`  ${pl.workflows.length} workflows, ${pl.recent.length} recent runs`);
+} catch (err) {
+  failures++;
+  console.error(`✖ Pipeline sync failed, keeping previous snapshot: ${(err as Error).message}`);
 }
 
 if (failures && process.env.SYNC_STRICT === "1") process.exit(1);

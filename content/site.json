@@ -33,6 +33,7 @@
   "github": {
     "excludeRepos": ["Tanvi-1496"],
     "includeForks": false,
-    "newRepoDays": 30
+    "newRepoDays": 30,
+    "sourceRepo": "Tanvi-1496/tanvi-jaware-portfolio"
   }
 }

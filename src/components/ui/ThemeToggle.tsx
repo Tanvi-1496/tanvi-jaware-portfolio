@@ -9,7 +9,12 @@ export function ThemeToggle() {
   const [theme, setTheme] = useState<Theme | null>(null);
 
   useEffect(() => {
-    setTheme((document.documentElement.dataset.theme as Theme) ?? "dark");
+    const read = () => setTheme((document.documentElement.dataset.theme as Theme) ?? "dark");
+    read();
+    // Stay in sync when something else (the command palette) changes the theme.
+    const mo = new MutationObserver(read);
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    return () => mo.disconnect();
   }, []);
 
   function toggle() {

@@ -15,6 +15,6 @@ export async function POST(req: Request) {
   const b = Buffer.from(secret);
   if (a.length !== b.length || !timingSafeEqual(a, b)) return json({ error: "Unauthorized" }, { status: 401 });
 
-  for (const p of ["/", "/api/github", "/api/leetcode", "/api/activity", "/resume"]) revalidatePath(p);
+  for (const p of ["/", "/api/github", "/api/leetcode", "/api/activity", "/api/pipeline", "/resume"]) revalidatePath(p);
   return json({ revalidated: true, at: new Date().toISOString() });
 }

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ThemeToggle } from "./ThemeToggle";
+import { PaletteButton } from "./CommandPalette";
 import { CloseIcon, MenuIcon } from "./icons";
 
 const LINKS = [
@@ -80,6 +81,7 @@ export function Nav({ resumeHref }: { resumeHref: string }) {
         </ul>
 
         <div className="flex items-center gap-2">
+          <PaletteButton />
           <ThemeToggle />
           <a href={resumeHref} className="btn btn-ghost hidden !px-4 !py-1.5 text-sm sm:inline-flex">
             Résumé

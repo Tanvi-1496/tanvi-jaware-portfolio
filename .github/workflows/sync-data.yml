@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: read # read this repo's workflow runs for the pipeline panel
 
 concurrency:
   group: sync-data
@@ -37,15 +38,15 @@ jobs:
       - name: Commit changed snapshots
         id: commit
         run: |
-          if git diff --quiet -- data/github.json data/leetcode.json; then
+          if git diff --quiet -- data/github.json data/leetcode.json data/pipeline.json; then
             echo "No changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "portfolio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/github.json data/leetcode.json
-          git commit -m "chore(data): sync GitHub & LeetCode snapshots"
+          git add data/github.json data/leetcode.json data/pipeline.json
+          git commit -m "chore(data): sync GitHub, LeetCode & pipeline snapshots"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 

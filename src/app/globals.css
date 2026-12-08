@@ -34,6 +34,7 @@
   --heat-3: #7d69e6;
   --heat-4: #cbbaff;
   --ok: #3ccf91;
+  --bad: #f08a8a;
   --shadow: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 20px 50px -24px rgb(0 0 0 / 0.6);
 }
 
@@ -65,6 +66,7 @@
   --heat-3: #7258dc;
   --heat-4: #4a32b5;
   --ok: #138a57;
+  --bad: #c0392b;
   --shadow: 0 1px 0 rgb(255 255 255 / 0.8) inset, 0 18px 40px -24px rgb(30 20 90 / 0.25);
 }
 
@@ -88,6 +90,7 @@
   --color-medium: var(--medium);
   --color-hard: var(--hard);
   --color-ok: var(--ok);
+  --color-bad: var(--bad);
   --font-display: "Fraunces Variable", ui-serif, Georgia, serif;
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;

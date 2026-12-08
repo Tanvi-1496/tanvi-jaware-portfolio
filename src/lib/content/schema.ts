@@ -25,6 +25,8 @@ export const siteSchema = z.object({
     excludeRepos: z.array(z.string()),
     includeForks: z.boolean(),
     newRepoDays: z.number().int().positive(),
+    /** owner/name of this portfolio's repository, for the "How this site ships" panel. */
+    sourceRepo: z.string().regex(/^[\w.-]+\/[\w.-]+$/),
   }),
 });
 

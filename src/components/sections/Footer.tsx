@@ -16,7 +16,7 @@ export function Footer({ builtAt }: { builtAt: string }) {
             {commit ? (
               <>
                 {" · "}
-                <a className="hover:text-fg" href={`${site.socials.github.url}/tanvi-jaware-portfolio/commit/${commit}`} target="_blank" rel="noopener noreferrer">
+                <a className="hover:text-fg" href={`https://github.com/${site.github.sourceRepo}/commit/${commit}`} target="_blank" rel="noopener noreferrer">
                   {commit}
                 </a>
               </>
@@ -33,7 +33,7 @@ export function Footer({ builtAt }: { builtAt: string }) {
           <a href={site.socials.leetcode.url} target="_blank" rel="noopener noreferrer" aria-label="LeetCode" className="hover:text-fg">
             <LeetCodeIcon size={17} />
           </a>
-          <a href={`${site.socials.github.url}/tanvi-jaware-portfolio`} target="_blank" rel="noopener noreferrer" className="font-mono text-xs hover:text-fg">
+          <a href={`https://github.com/${site.github.sourceRepo}`} target="_blank" rel="noopener noreferrer" className="font-mono text-xs hover:text-fg">
             source ↗
           </a>
         </div>
