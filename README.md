@@ -167,6 +167,7 @@ See [docs/CONTENT.md](docs/CONTENT.md). In short:
 | <img src="docs/screenshots/projects.jpg" alt="Projects section"> | <img src="docs/screenshots/live.jpg" alt="Live GitHub and LeetCode dashboard"> |
 | <img src="docs/screenshots/hero-light.jpg" alt="Light theme"> | <img src="docs/screenshots/skills.jpg" alt="Skills section"> |
 | <img src="docs/screenshots/experience.jpg" alt="Experience timeline"> | <img src="docs/screenshots/mobile.jpg" alt="Mobile layout" width="260"> |
+| <img src="docs/screenshots/pipeline.jpg" alt="How this site ships: the portfolio's own CI/CD runs"> | <img src="docs/screenshots/command-palette.jpg" alt="Ctrl+K command palette"> |
 
 ## Security
 
