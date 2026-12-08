@@ -1,0 +1,61 @@
+{
+  "certificates": [
+    {
+      "id": "lt-devops",
+      "title": "DevOps Training Certificate",
+      "issuer": "L&T Learning & Development Centre",
+      "kind": "certificate",
+      "date": null,
+      "description": "Six-day residential DevOps training, conducted through Vidyalankar Institute of Technology.",
+      "file": null,
+      "url": null
+    },
+    {
+      "id": "elevate-labs",
+      "title": "DevOps Internship Completion Letter",
+      "issuer": "Elevate Labs",
+      "kind": "letter",
+      "date": null,
+      "description": "Completion of the DevOps internship: CI/CD, Terraform, Docker, autoscaling and DevSecOps.",
+      "file": null,
+      "url": null
+    },
+    {
+      "id": "crossasyst",
+      "title": "Internship Certificate",
+      "issuer": "CrossAsyst Infotech",
+      "kind": "certificate",
+      "date": "2024-07",
+      "description": "Internship from 3 June to 13 July 2024, recognising punctuality and a hard-working attitude.",
+      "file": null,
+      "url": null
+    },
+    {
+      "id": "java-dsa",
+      "title": "Java Data Structures & Algorithms",
+      "issuer": "Udemy",
+      "kind": "certificate",
+      "date": null,
+      "description": "Course certificate in data structures and algorithms with Java.",
+      "file": null,
+      "url": null
+    },
+    {
+      "id": "inamigos",
+      "title": "Internship Certificates",
+      "issuer": "InAmigos Foundation",
+      "kind": "certificate",
+      "date": null,
+      "description": "Internship-related certificates for web development, UI/UX and digital-initiative work.",
+      "file": null,
+      "url": null
+    }
+  ],
+  "achievements": [
+    { "id": "diploma-topper", "title": "College topper, Diploma Semester IV", "detail": "Scored 89%, Vidyalankar Polytechnic", "icon": "trophy" },
+    { "id": "hod-award", "title": "HOD INFT award", "detail": "Department of Information Technology, Vidyalankar Polytechnic", "icon": "award" },
+    { "id": "cgpa", "title": "9.83 CGPA", "detail": "B.Tech IT up to Semester IV (9.78 · 9.88)", "icon": "chart" },
+    { "id": "social-service", "title": "Social Service Internship felicitation", "detail": "Recognised for social-service internship work", "icon": "heart" },
+    { "id": "ssc-rank", "title": "Third rank in school, SSC", "detail": "91.60%, Saket Vidya Mandir English High School", "icon": "medal" }
+  ]
+}

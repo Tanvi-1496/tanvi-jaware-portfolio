@@ -1,0 +1,38 @@
+{
+  "name": "Tanvi Jaware",
+  "shortName": "Tanvi",
+  "headline": "DevOps & Cloud Engineer · Full-Stack & Android Developer",
+  "roles": ["DevOps & Cloud Engineer", "Full-Stack Developer", "Android Developer"],
+  "tagline": "I build the pipelines that ship software — and the software they ship.",
+  "intro": "Third-year B.Tech Information Technology student at Vidyalankar Institute of Technology, Mumbai. I work across CI/CD, infrastructure as code, containers, observability and DevSecOps, and I build the full-stack and data-driven applications that run on top of them.",
+  "about": [
+    "My strongest direction is DevOps and cloud engineering. I enjoy the part of software that most people never see: the pipeline that builds and tests every commit, the Terraform that makes an environment reproducible, the dashboards and alerts that say something is wrong before a user does, and the security gates that stop a vulnerable build from shipping.",
+    "I came to this through development. A diploma in IT, internships in full-stack and web work, and projects in machine learning and semantic search taught me what developers need from a platform. Now I build that platform: Jenkins and GitHub Actions pipelines, Docker and Kubernetes workloads, Prometheus, Grafana, Loki and Jaeger stacks, and SAST/SCA/DAST scanning wired into CI.",
+    "I'm looking for opportunities in DevOps, cloud, platform and software engineering where reliability, automation and good engineering habits matter."
+  ],
+  "focus": [
+    { "title": "CI/CD & automation", "text": "Jenkins and GitHub Actions pipelines: build, test, scan, deploy." },
+    { "title": "Cloud & infrastructure as code", "text": "Terraform-defined, reproducible infrastructure and container workloads." },
+    { "title": "Containers & orchestration", "text": "Docker, Docker Compose, Kubernetes, Minikube and HPA autoscaling." },
+    { "title": "Observability", "text": "Metrics, logs, traces and alerts with Prometheus, Grafana, Loki and Jaeger." },
+    { "title": "DevSecOps", "text": "Bandit SAST in CI, with Snyk, Trivy and OWASP ZAP explored in a team pipeline." },
+    { "title": "Software, data & AI", "text": "FastAPI and Express back ends, Android, Pandas analytics, ML models and vector search." }
+  ],
+  "location": "Mumbai, India",
+  "email": "vibhavari.14092006@gmail.com",
+  "availability": "Open to DevOps, cloud and software engineering opportunities",
+  "socials": {
+    "github": { "username": "Tanvi-1496", "url": "https://github.com/Tanvi-1496" },
+    "linkedin": { "username": "tanvijaware", "url": "https://www.linkedin.com/in/tanvijaware/" },
+    "leetcode": { "username": "Tanvi_1496", "url": "https://leetcode.com/u/Tanvi_1496/" }
+  },
+  "resume": {
+    "pdf": null,
+    "note": "Set \"pdf\" to a file in /public/resume (e.g. \"/resume/Tanvi_Jaware_Resume.pdf\") to offer a direct PDF download. Otherwise the generated /resume page is used."
+  },
+  "github": {
+    "excludeRepos": ["Tanvi-1496"],
+    "includeForks": false,
+    "newRepoDays": 30
+  }
+}

@@ -1,0 +1,246 @@
+[
+  {
+    "id": "observex",
+    "title": "ObserveX",
+    "repo": "ObserveX",
+    "tagline": "A full observability stack: metrics, logs, traces and alerts in one Compose file.",
+    "description": "ObserveX runs a production-style observability platform locally with Docker Compose. A demo application and Node Exporter feed Prometheus for metrics, Promtail ships logs into Loki, Jaeger collects distributed traces, Alertmanager routes alerts, and Grafana brings it all together in dashboards.",
+    "categories": ["devops", "observability"],
+    "featured": true,
+    "role": null,
+    "highlights": [
+      "Metrics monitoring and infrastructure monitoring with Prometheus and Node Exporter",
+      "Centralised logging with Promtail → Loki",
+      "Distributed tracing with Jaeger",
+      "Alert routing with Alertmanager",
+      "Grafana dashboards across metrics, logs and traces"
+    ],
+    "facts": [
+      { "label": "Prometheus", "value": "2.51.2" },
+      { "label": "Grafana", "value": "11.1.0" },
+      { "label": "Loki / Promtail", "value": "3.0.0" }
+    ],
+    "stack": ["Docker Compose", "Prometheus", "Grafana", "Loki", "Promtail", "Alertmanager", "Jaeger", "Node Exporter"],
+    "architecture": {
+      "caption": "Three telemetry signals, one pane of glass",
+      "lanes": [
+        { "label": "Metrics", "nodes": ["Demo app · Node Exporter", "Prometheus", "Alertmanager"] },
+        { "label": "Logs", "nodes": ["Container logs", "Promtail", "Loki"] },
+        { "label": "Traces", "nodes": ["Instrumented app", "Jaeger"] },
+        { "label": "Visualise", "nodes": ["Prometheus · Loki · Jaeger", "Grafana dashboards"] }
+      ]
+    },
+    "links": { "live": null },
+    "image": null
+  },
+  {
+    "id": "secure-stream",
+    "title": "Secure Stream",
+    "repo": "secure-stream-devsecops",
+    "tagline": "A DevSecOps pipeline that scans code, dependencies, containers and the running app.",
+    "description": "A team project (team ReverseFlash) that wraps an intentionally vulnerable Flask app in a GitHub Actions pipeline with SAST, SCA, container scanning and DAST, gated by a quality check. As the code auditor, I owned the Bandit static-analysis stage and the Prometheus and Grafana monitoring stack.",
+    "categories": ["devops", "security"],
+    "featured": true,
+    "role": "Person 2 · Code Auditor",
+    "highlights": [
+      "Bandit static application security testing (branch person2-bandit-scan, commit 7ed6a4d)",
+      "Prometheus metrics exposed at /metrics, scraped on :9090",
+      "Grafana dashboards on :3001 (branch monitoring-stack)",
+      "DevSecOps integration alongside Snyk, Trivy and OWASP ZAP stages"
+    ],
+    "facts": [
+      { "label": "Team", "value": "ReverseFlash" },
+      { "label": "My stage", "value": "Bandit SAST" },
+      { "label": "Ports", "value": "9090 · 3001" }
+    ],
+    "stack": ["Bandit", "Prometheus", "Grafana", "GitHub Actions", "Docker", "Snyk", "Trivy", "OWASP ZAP"],
+    "architecture": {
+      "caption": "Every push runs the full security gate",
+      "lanes": [
+        { "label": "Pipeline", "nodes": ["git push", "Bandit SAST", "Snyk SCA", "Docker build", "Trivy image scan", "OWASP ZAP DAST", "Quality gate"] },
+        { "label": "Monitoring", "nodes": ["App /metrics", "Prometheus :9090", "Grafana :3001"] }
+      ]
+    },
+    "links": { "live": null },
+    "image": null
+  },
+  {
+    "id": "jenkins-pipeline",
+    "title": "Jenkins Docker CI/CD Pipeline",
+    "repo": "jenkins-docker-cicd-pipeline",
+    "tagline": "Code to container to Nginx, driven by a Jenkinsfile.",
+    "description": "Pipeline Studio demonstrates how code moves from a GitHub repository through a declarative Jenkins pipeline: the image is built, verified and deployed as an Nginx container. A showcase site and a LaunchPad app are published on GitHub Pages.",
+    "categories": ["devops"],
+    "featured": false,
+    "role": null,
+    "highlights": [
+      "Declarative pipeline in a Jenkinsfile",
+      "Docker image build and verification",
+      "Deployment as an Nginx container"
+    ],
+    "facts": [{ "label": "Stages", "value": "Build → Test → Deploy" }],
+    "stack": ["Jenkins", "Docker", "Nginx", "Jenkinsfile", "GitHub"],
+    "architecture": {
+      "caption": "Declarative Jenkins pipeline",
+      "lanes": [{ "label": "Pipeline", "nodes": ["GitHub", "Jenkins", "Build image", "Test", "Deploy · Nginx"] }]
+    },
+    "links": { "live": "https://tanvi-1496.github.io/jenkins-docker-cicd-pipeline/" },
+    "image": null
+  },
+  {
+    "id": "terraform-iac",
+    "title": "Infrastructure as Code with Terraform & Docker",
+    "repo": "Infrastructure-as-Code-using-Terraform-and-Docker",
+    "tagline": "An Nginx server defined, planned and applied entirely as code.",
+    "description": "Terraform uses the Docker provider to provision an Nginx container declaratively, so the environment is reviewable, repeatable and destroyable with a single command, with state tracked by Terraform rather than by hand.",
+    "categories": ["devops", "cloud"],
+    "featured": false,
+    "role": null,
+    "highlights": ["Declarative provisioning with init → plan → apply", "Docker provider pinned to 3.9.0", "Clean teardown with terraform destroy"],
+    "facts": [
+      { "label": "Provider", "value": "docker 3.9.0" },
+      { "label": "Container", "value": "terraform-nginx" },
+      { "label": "Ports", "value": "8080 → 80" }
+    ],
+    "stack": ["Terraform", "Docker", "Nginx", "Infrastructure as Code"],
+    "architecture": {
+      "caption": "Desired state in, running container out",
+      "lanes": [{ "label": "Workflow", "nodes": ["main.tf", "terraform plan", "terraform apply", "Docker provider", "terraform-nginx :8080"] }]
+    },
+    "links": { "live": null },
+    "image": null
+  },
+  {
+    "id": "scalelab",
+    "title": "ScaleLab: Autoscaling Simulator",
+    "repo": "scalelab-autoscaling-simulator",
+    "tagline": "See how horizontal, vertical and hybrid scaling respond to load.",
+    "description": "An interactive dashboard and REST API backed by a tested scaling engine. Set a workload and ScaleLab computes how many instances, CPUs and how much memory the application needs under each strategy, within configured limits.",
+    "categories": ["devops", "cloud"],
+    "featured": false,
+    "role": null,
+    "highlights": ["Horizontal, vertical and hybrid strategies", "Unit-tested scaling engine", "Containerised with Docker, tested in GitHub Actions"],
+    "facts": [
+      { "label": "Capacity", "value": "250 req / CPU core" },
+      { "label": "Horizontal max", "value": "10 instances" },
+      { "label": "Vertical max", "value": "4 CPU · 8 GB" }
+    ],
+    "stack": ["Node.js", "Express.js", "Docker", "GitHub Actions"],
+    "architecture": {
+      "caption": "Workload in, capacity plan out",
+      "lanes": [{ "label": "Engine", "nodes": ["Workload (req/s)", "Scaling engine", "Horizontal · Vertical · Hybrid", "Capacity & metrics"] }]
+    },
+    "links": { "live": null },
+    "image": null
+  },
+  {
+    "id": "mini-devsecops",
+    "title": "Mini DevSecOps Security Scanner",
+    "repo": "mini-devsecops-security-scanner",
+    "tagline": "A Python scanner and Streamlit dashboard for secrets and risky configuration.",
+    "description": "Scans a project for hard-coded passwords, API keys, tokens and other risky patterns, and reports them through a CLI or an interactive Streamlit dashboard with a security score. Built with a feature-branch Git workflow, pull requests, tests and release tagging. I also reworked the documentation to use PNG screenshots in place of MHTML captures.",
+    "categories": ["security", "devops"],
+    "featured": false,
+    "role": null,
+    "highlights": ["Secret and misconfiguration detection", "CLI and Streamlit dashboard", "Tests, PR-based workflow and release tags"],
+    "facts": [{ "label": "Interfaces", "value": "CLI · Streamlit" }],
+    "stack": ["Python", "Streamlit", "Git", "GitHub", "DevSecOps"],
+    "architecture": {
+      "caption": "Shift-left scanning",
+      "lanes": [{ "label": "Flow", "nodes": ["Project files", "Pattern scanner", "Findings + score", "CLI / dashboard"] }]
+    },
+    "links": { "live": null },
+    "image": null
+  },
+  {
+    "id": "revora",
+    "title": "AI-Powered Gym & Sports Recovery",
+    "repo": "ai_powered_gym_and_sports_recovery",
+    "tagline": "Predicting athlete recovery and readiness from physiological data.",
+    "description": "REVORA is a recovery platform built on a machine-learning model that predicts athlete readiness. The model is an Extra Trees Regressor validated with GroupKFold, so the reported scores come from held-out groups rather than leaked rows.",
+    "categories": ["ai"],
+    "featured": true,
+    "role": null,
+    "highlights": [
+      "Dataset of 23,799 rows × 49 columns covering 456 athletes",
+      "42 engineered features",
+      "Extra Trees Regressor with GroupKFold cross-validation"
+    ],
+    "facts": [
+      { "label": "MAE", "value": "8.04" },
+      { "label": "R²", "value": "0.78" },
+      { "label": "Athletes", "value": "456" }
+    ],
+    "stack": ["Python", "Pandas", "scikit-learn", "Extra Trees Regressor", "GroupKFold", "FastAPI"],
+    "architecture": {
+      "caption": "Grouped validation keeps the metrics honest",
+      "lanes": [{ "label": "ML pipeline", "nodes": ["23,799 records", "42 features", "Extra Trees", "GroupKFold CV", "MAE 8.04 · R² 0.78"] }]
+    },
+    "links": { "live": null },
+    "image": null
+  },
+  {
+    "id": "skillswap",
+    "title": "SkillSwap: Learn. Mentor. Grow.",
+    "repo": "SkillSwap-Learn.-Mentor.-Grow.",
+    "tagline": "Semantic mentor matching with pgvector and Sentence-BERT.",
+    "description": "A mentorship platform that turns learner profiles into 384-dimensional Sentence-BERT embeddings, retrieves the closest mentors with pgvector, and re-ranks them with a transparent weighted score. Supabase Auth, JWT and PostgreSQL Row Level Security protect the data.",
+    "categories": ["ai", "web"],
+    "featured": true,
+    "role": null,
+    "highlights": [
+      "Two-stage matching: retrieve the top 15 candidates, re-rank to the top 3",
+      "Weights: semantic 60% · goal & skill 15% · experience 10% · rating 10% · availability 5%",
+      "Supabase Auth with JWT and PostgreSQL Row Level Security"
+    ],
+    "facts": [
+      { "label": "Embedding", "value": "all-MiniLM-L6-v2" },
+      { "label": "Retrieve → rank", "value": "15 → 3" }
+    ],
+    "stack": ["Express.js", "PostgreSQL", "Supabase", "pgvector", "Sentence-BERT", "JWT", "Row Level Security"],
+    "architecture": {
+      "caption": "Retrieve broadly, rank precisely",
+      "lanes": [{ "label": "Matching", "nodes": ["Learner profile", "MiniLM embedding", "pgvector top 15", "Weighted re-rank", "Top 3 mentors"] }]
+    },
+    "links": { "live": null },
+    "image": null
+  },
+  {
+    "id": "udaan",
+    "title": "Udaan Foundation",
+    "repo": null,
+    "tagline": "An education and digital-empowerment website concept for underprivileged children.",
+    "description": "Designed during my InAmigos Foundation internship and built with Lovable AI. The site covers the full NGO journey: programmes, impact, volunteering, donations, gallery and contact.",
+    "categories": ["web"],
+    "featured": false,
+    "role": "InAmigos Foundation internship",
+    "highlights": ["Home, About, Programs, Impact, Get Involved, Donate, Gallery and Contact sections"],
+    "facts": [{ "label": "Built with", "value": "Lovable AI" }],
+    "stack": ["Lovable AI", "UI/UX", "Figma"],
+    "architecture": null,
+    "links": { "live": "https://udaan-pathways-for-all.lovable.app" },
+    "image": null
+  },
+  {
+    "id": "portfolio",
+    "title": "This portfolio",
+    "repo": "tanvi-jaware-portfolio",
+    "tagline": "A self-updating personal platform, engineered like a product.",
+    "description": "Next.js on Vercel with server-side integrations for GitHub and LeetCode, a scheduled GitHub Actions sync with committed snapshots as fallback, an issue-driven publishing workflow for LinkedIn posts and achievements, and CI with type-checks, tests and a production build on every push.",
+    "categories": ["web", "devops"],
+    "featured": false,
+    "role": null,
+    "highlights": ["ISR caching with graceful fallbacks", "Issue-form → commit → deploy publishing flow", "Secrets kept server-side; strict security headers"],
+    "facts": [{ "label": "Refresh", "value": "Hourly ISR · 6-hourly sync" }],
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Vercel", "GitHub Actions", "Resend"],
+    "architecture": {
+      "caption": "Push to deploy, sync to stay current",
+      "lanes": [
+        { "label": "Data", "nodes": ["GitHub · LeetCode APIs", "Server-side fetch + ISR", "Snapshot fallback"] },
+        { "label": "Content", "nodes": ["Issue form", "GitHub Action", "Commit", "Vercel deploy"] }
+      ]
+    },
+    "links": { "live": null },
+    "image": null
+  }
+]

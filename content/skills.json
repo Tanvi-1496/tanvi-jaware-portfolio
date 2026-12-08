@@ -1,0 +1,108 @@
+{
+  "legend": {
+    "applied": "Used hands-on in a project, internship or training",
+    "explored": "Studied or explored; not yet used in a shipped project"
+  },
+  "categories": [
+    {
+      "id": "devops",
+      "title": "DevOps & Cloud",
+      "items": [
+        { "name": "Linux", "level": "applied", "usedIn": ["lt-devops"] },
+        { "name": "Git & GitHub", "level": "applied", "usedIn": ["lt-devops", "mini-devsecops"] },
+        { "name": "Docker", "level": "applied", "usedIn": ["observex", "jenkins-pipeline", "terraform-iac", "scalelab"] },
+        { "name": "Docker Compose", "level": "applied", "usedIn": ["observex"] },
+        { "name": "Jenkins", "level": "applied", "usedIn": ["jenkins-pipeline"] },
+        { "name": "GitHub Actions", "level": "applied", "usedIn": ["secure-stream", "scalelab", "portfolio"] },
+        { "name": "Terraform", "level": "applied", "usedIn": ["terraform-iac"] },
+        { "name": "Kubernetes", "level": "applied", "usedIn": ["lt-devops"] },
+        { "name": "Minikube & HPA", "level": "applied", "usedIn": ["lt-devops"] },
+        { "name": "CI/CD", "level": "applied", "usedIn": ["jenkins-pipeline", "secure-stream"] },
+        { "name": "Nginx", "level": "applied", "usedIn": ["jenkins-pipeline", "terraform-iac"] }
+      ]
+    },
+    {
+      "id": "observability",
+      "title": "Monitoring & Observability",
+      "items": [
+        { "name": "Prometheus", "level": "applied", "usedIn": ["observex", "secure-stream"] },
+        { "name": "Grafana", "level": "applied", "usedIn": ["observex", "secure-stream"] },
+        { "name": "Loki", "level": "applied", "usedIn": ["observex"] },
+        { "name": "Promtail", "level": "applied", "usedIn": ["observex"] },
+        { "name": "Alertmanager", "level": "applied", "usedIn": ["observex"] },
+        { "name": "Jaeger", "level": "applied", "usedIn": ["observex"] },
+        { "name": "Node Exporter", "level": "applied", "usedIn": ["observex"] }
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "items": [
+        { "name": "Bandit (SAST)", "level": "applied", "usedIn": ["secure-stream"] },
+        { "name": "Secret scanning", "level": "applied", "usedIn": ["mini-devsecops"] },
+        { "name": "DevSecOps", "level": "applied", "usedIn": ["secure-stream", "mini-devsecops"] },
+        { "name": "Snyk (SCA)", "level": "explored", "usedIn": [] },
+        { "name": "Trivy", "level": "explored", "usedIn": [] },
+        { "name": "OWASP ZAP (DAST)", "level": "explored", "usedIn": [] }
+      ]
+    },
+    {
+      "id": "languages",
+      "title": "Programming",
+      "items": [
+        { "name": "Java", "level": "applied", "usedIn": [] },
+        { "name": "Python", "level": "applied", "usedIn": ["revora", "mini-devsecops", "secure-stream"] },
+        { "name": "SQL", "level": "applied", "usedIn": ["bluestock"] },
+        { "name": "JavaScript", "level": "applied", "usedIn": ["scalelab", "skillswap"] },
+        { "name": "TypeScript", "level": "applied", "usedIn": ["portfolio"] }
+      ]
+    },
+    {
+      "id": "development",
+      "title": "Development",
+      "items": [
+        { "name": "FastAPI", "level": "applied", "usedIn": ["revora"] },
+        { "name": "Express.js", "level": "applied", "usedIn": ["skillswap", "scalelab"] },
+        { "name": "Next.js", "level": "applied", "usedIn": ["portfolio"] },
+        { "name": "Full-stack development", "level": "applied", "usedIn": ["skillswap", "sapphire-iq"] },
+        { "name": "Android development", "level": "applied", "usedIn": [] },
+        { "name": "Streamlit", "level": "applied", "usedIn": ["mini-devsecops"] }
+      ]
+    },
+    {
+      "id": "data-ai",
+      "title": "Data & AI",
+      "items": [
+        { "name": "Pandas", "level": "applied", "usedIn": ["revora", "bluestock"] },
+        { "name": "Machine learning", "level": "applied", "usedIn": ["revora"] },
+        { "name": "Extra Trees Regressor", "level": "applied", "usedIn": ["revora"] },
+        { "name": "GroupKFold validation", "level": "applied", "usedIn": ["revora"] },
+        { "name": "Sentence-BERT", "level": "applied", "usedIn": ["skillswap"] },
+        { "name": "Vector search", "level": "applied", "usedIn": ["skillswap"] },
+        { "name": "Gemini API", "level": "applied", "usedIn": ["portfolio"] }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Databases & Auth",
+      "items": [
+        { "name": "PostgreSQL", "level": "applied", "usedIn": ["skillswap"] },
+        { "name": "Supabase", "level": "applied", "usedIn": ["skillswap"] },
+        { "name": "pgvector", "level": "applied", "usedIn": ["skillswap"] },
+        { "name": "JWT", "level": "applied", "usedIn": ["skillswap"] },
+        { "name": "Row Level Security", "level": "applied", "usedIn": ["skillswap"] }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Design & Platforms",
+      "items": [
+        { "name": "Figma", "level": "applied", "usedIn": ["inamigos"] },
+        { "name": "Lovable AI", "level": "applied", "usedIn": ["udaan"] },
+        { "name": "Vercel", "level": "applied", "usedIn": ["portfolio"] },
+        { "name": "Render", "level": "applied", "usedIn": [] },
+        { "name": "Resend", "level": "applied", "usedIn": ["portfolio"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "btech",
+    "degree": "B.Tech, Information Technology",
+    "institution": "Vidyalankar Institute of Technology",
+    "affiliation": "University of Mumbai",
+    "period": null,
+    "status": "Third year · in progress",
+    "score": {
+      "label": "CGPA up to Semester IV",
+      "value": "9.83"
+    },
+    "details": [
+      {
+        "label": "Semester III CGPI",
+        "value": "9.78"
+      },
+      {
+        "label": "Semester IV CGPI",
+        "value": "9.88"
+      }
+    ],
+    "honours": []
+  },
+  {
+    "id": "diploma",
+    "degree": "Diploma, Information Technology",
+    "institution": "Vidyalankar Polytechnic",
+    "affiliation": null,
+    "period": "Jun 2022 – Jun 2025",
+    "status": "Completed",
+    "score": {
+      "label": "Overall",
+      "value": "91.75%"
+    },
+    "details": [],
+    "honours": [
+      "Semester IV college topper (89%)",
+      "HOD INFT award"
+    ]
+  },
+  {
+    "id": "ssc",
+    "degree": "Secondary School Certificate (SSC)",
+    "institution": "Saket Vidya Mandir English High School",
+    "affiliation": null,
+    "period": null,
+    "status": "Completed",
+    "score": {
+      "label": "Overall",
+      "value": "91.60%"
+    },
+    "details": [],
+    "honours": [
+      "Third rank in school"
+    ]
+  }
+]

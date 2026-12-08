@@ -1,0 +1,92 @@
+[
+  {
+    "id": "sapphire-iq",
+    "kind": "internship",
+    "organisation": "Sapphire IQ",
+    "role": "Full Stack Developer Intern",
+    "period": null,
+    "status": "ongoing",
+    "summary": "Currently interning as a full-stack developer.",
+    "highlights": [],
+    "stack": [],
+    "links": []
+  },
+  {
+    "id": "bluestock",
+    "kind": "internship",
+    "organisation": "BlueStock Fintech",
+    "role": "Data Analyst Intern",
+    "period": null,
+    "status": "ongoing",
+    "summary": "Currently interning as a data analyst.",
+    "highlights": [],
+    "stack": ["SQL", "Python", "Pandas", "Data analysis", "Business data interpretation"],
+    "stackLabel": "Toolkit",
+    "links": []
+  },
+  {
+    "id": "elevate-labs",
+    "kind": "internship",
+    "organisation": "Elevate Labs",
+    "role": "DevOps Intern",
+    "period": null,
+    "status": "completed",
+    "summary": "Hands-on DevOps internship covering pipelines, infrastructure as code, containers and security automation.",
+    "highlights": [
+      "Jenkins and Docker CI/CD pipelines (Build → Test → Deploy)",
+      "Infrastructure as code with Terraform",
+      "Docker-based deployment",
+      "Autoscaling simulation",
+      "DevSecOps and GitHub Actions automation"
+    ],
+    "stack": ["Jenkins", "Docker", "Terraform", "GitHub Actions", "CI/CD", "DevSecOps"],
+    "links": [{ "label": "Internship completion letter", "href": "#certifications" }]
+  },
+  {
+    "id": "inamigos",
+    "kind": "internship",
+    "organisation": "InAmigos Foundation",
+    "role": "Web Development, UI/UX & Digital Initiatives Intern",
+    "period": null,
+    "status": "completed",
+    "summary": "Website, UI/UX and digital-initiative work for an NGO.",
+    "highlights": [
+      "Website tasks and website auditing",
+      "UI/UX design in Figma",
+      "AI-assisted website development and NGO website concepts",
+      "Major project: Udaan Foundation, an education and digital-empowerment website concept"
+    ],
+    "stack": ["UI/UX", "Figma", "Lovable AI", "Web auditing"],
+    "links": [{ "label": "Udaan Foundation (live)", "href": "https://udaan-pathways-for-all.lovable.app" }]
+  },
+  {
+    "id": "crossasyst",
+    "kind": "internship",
+    "organisation": "CrossAsyst Infotech",
+    "role": "Intern",
+    "period": "3 Jun 2024 – 13 Jul 2024",
+    "status": "completed",
+    "summary": "Six-week internship. The internship certificate recognises punctuality and a hard-working attitude.",
+    "highlights": [],
+    "stack": [],
+    "links": []
+  },
+  {
+    "id": "lt-devops",
+    "kind": "training",
+    "organisation": "L&T Learning & Development Centre, Madh Island",
+    "role": "Residential DevOps Training",
+    "period": "Six-day residential programme",
+    "status": "completed",
+    "summary": "Intensive residential DevOps training conducted through Vidyalankar Institute of Technology, with hands-on mini projects for every topic.",
+    "highlights": [
+      "Linux, Git and GitHub workflows",
+      "Docker, GitHub Actions and Jenkins CI/CD",
+      "Terraform infrastructure as code",
+      "Kubernetes on Minikube with Horizontal Pod Autoscaling",
+      "Monitoring and observability with Prometheus and Grafana"
+    ],
+    "stack": ["Linux", "Git", "Docker", "GitHub Actions", "Jenkins", "Terraform", "Kubernetes", "Minikube", "HPA", "Prometheus", "Grafana"],
+    "links": [{ "label": "Mini projects on GitHub", "href": "https://github.com/Tanvi-1496/LandT_mini_projects" }]
+  }
+]
