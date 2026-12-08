@@ -4,7 +4,7 @@ Everything a visitor reads comes from `content/`. CI validates every change (`sr
 
 | I want to… | Do this |
 |---|---|
-| Show a new GitHub repo | Nothing. It appears automatically. To feature it with a rich card, add an entry to `content/projects.json` with `"repo": "<name>"`. |
+| Show a new GitHub repo | Nothing. It appears automatically. To feature it with a rich card, add an entry to `content/projects.json` with `"repo": "<name>"`; it is then also searchable in the Ctrl+K command palette. |
 | Hide a repo | Add its name to `content/site.json → github.excludeRepos`. |
 | Post a LinkedIn update or achievement | GitHub → **Issues → New issue → 📣 Publish an update**. Or `npm run new:update -- --title "…" --source linkedin --url … --body "…"`. |
 | Add an internship or training | Add an object to `content/experience.json` (`status`: `ongoing` or `completed`). |

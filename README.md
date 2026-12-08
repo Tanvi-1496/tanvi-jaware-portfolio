@@ -5,10 +5,11 @@
 **A self-updating personal portfolio, engineered like a product.**
 DevOps & Cloud Engineer · Full-Stack & Android Developer
 
-[Live site](https://tanvi-jaware.vercel.app) · [GitHub](https://github.com/Tanvi-1496) · [LinkedIn](https://www.linkedin.com/in/tanvijaware/) · [LeetCode](https://leetcode.com/u/Tanvi_1496/)
+[Live site](https://tanvi-jaware-portfolio.vercel.app) · [GitHub](https://github.com/Tanvi-1496) · [LinkedIn](https://www.linkedin.com/in/tanvijaware/) · [LeetCode](https://leetcode.com/u/Tanvi_1496/)
 
 [![CI](https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/workflows/ci.yml)
 [![Sync live data](https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/workflows/sync-data.yml/badge.svg)](https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/workflows/sync-data.yml)
+[![Post-deploy smoke test](https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/workflows/smoke-test.yml/badge.svg)](https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/workflows/smoke-test.yml)
 
 <img src="docs/screenshots/hero-dark.jpg" alt="Portfolio hero section in dark mode" width="100%">
 
@@ -21,6 +22,7 @@ Most student portfolios are static pages that go stale the week after they're pu
 - **Create a public GitHub repo** and it appears in *More on GitHub* (with a `New` badge) and in the activity stream, with no code change.
 - **Solve LeetCode problems** and the dashboard's totals, difficulty split, submission heatmap and recent solves update on their own.
 - **Publish a LinkedIn post or achievement** by filling in a GitHub issue form. An Action commits it, and Vercel deploys it.
+- **Every deploy tests itself.** After Vercel ships a commit, a smoke test hits the live site and fails loudly if a page, API or security header breaks. The site shows its own pipeline runs in *How this site ships*.
 - **Edit content** (education, experience, projects, skills, certificates) as JSON, validated at build time. You never touch React.
 
 ## Features
@@ -34,6 +36,8 @@ Most student portfolios are static pages that go stale the week after they're pu
 | Skills | Categories with **applied vs explored** distinction and "used in" evidence. No fake percentages |
 | Certifications | Certificates, letters and achievements, with file and verification-URL slots for future uploads |
 | Live dashboard | GitHub panel (repos, stars, languages, contribution calendar), LeetCode panel (solved, difficulty, acceptance, streak, heatmap, recent), unified de-duplicated activity stream |
+| How this site ships | The portfolio's own CI/CD as a live panel: pipeline stages and the latest real GitHub Actions runs (status, commit, duration) |
+| Command palette | `Ctrl` + `K` (or `/`) to jump to any section or project, open profiles, copy the e-mail address or switch theme. Projects are added automatically from content |
 | Latest updates | LinkedIn posts and milestones from `content/updates/*.md` |
 | Résumé | `/resume` is generated from the same data and print/PDF-optimised; it can be swapped for a static PDF |
 | Contact | Validated form → Resend e-mail, with honeypot, timing check, rate limit and a mailto fallback |
@@ -72,6 +76,8 @@ flowchart LR
     SYNC[sync-data · every 6h]
     PUB[publish-update · issue form]
     CI[CI · typecheck/test/build/gitleaks]
+    SMOKE[smoke-test · after each deploy]
+    LINKS[link-check · weekly]
   end
   GH --> ISR
   LC --> ISR
@@ -79,6 +85,7 @@ flowchart LR
   SYNC -->|commit data/*.json snapshots| REPO[(Git repo)]
   PUB -->|commit content/updates/*.md| REPO
   REPO -->|push → deploy| Vercel
+  Vercel -->|deployment_status| SMOKE
   ISR -. on upstream failure .-> SNAP[data/*.json snapshot]
   API --> Resend
   API --> Gemini
@@ -103,10 +110,12 @@ Details and trade-offs: [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md).
 
 | Workflow | Trigger | Result |
 |---|---|---|
-| `ci.yml` | push, PR | typecheck, 13 unit tests, production build, `npm audit`, gitleaks secret scan |
-| `sync-data.yml` | every 6 h, manual | refreshes `data/github.json` and `data/leetcode.json`, commits only on change, pings `/api/revalidate` |
+| `ci.yml` | push, PR | typecheck, 15 unit tests, production build, `npm audit`, gitleaks secret scan |
+| `smoke-test.yml` | every successful Vercel production deployment, manual | 12 checks on the live URL: pages, all APIs, security headers, robots/sitemap, OG image, 404, contact validation, and that the deployed commit is the expected one |
+| `sync-data.yml` | every 6 h, manual | refreshes `data/github.json`, `data/leetcode.json` and `data/pipeline.json`, commits only on change, pings `/api/revalidate` |
 | `publish-update.yml` | issue opened/edited by the owner | validates the form, writes `content/updates/<date>-<slug>.md`, commits, comments, closes the issue |
-| Dependabot | weekly / monthly | npm and Actions updates |
+| `link-check.yml` | weekly, manual | checks every link in content and docs; opens (or updates) one `link-check` issue if any are broken |
+| Dependabot | weekly / monthly | grouped minor and patch updates for npm, grouped Actions updates; major versions are upgraded by hand |
 
 ## Local setup
 
@@ -122,10 +131,21 @@ npm run dev                  # http://localhost:3000
 |---|---|
 | `npm run dev` / `build` / `start` | Next.js |
 | `npm run typecheck` · `npm test` | TypeScript and Vitest |
-| `npm run sync:data` | Refresh the GitHub and LeetCode snapshots locally |
+| `npm run dev:wasm` | Dev server for machines that block Next's native compiler (see below) |
+| `npm run sync:data` | Refresh the GitHub, LeetCode and pipeline snapshots locally |
+| `npm run smoke -- https://<site>` | Run the post-deploy smoke test against any URL |
 | `npm run new:update -- --title "…" --source linkedin --url https://… --body "…"` | Create an update from the CLI |
 
 Requires Node.js ≥ 20.9 (22 recommended; the sync script uses Node's built-in TypeScript type stripping).
+
+**Windows with Smart App Control / Application Control.** If `npm run dev` fails with *"An Application Control policy has blocked this file … Failed to load SWC binary"*, Windows is blocking Next's native compiler. Leave the security setting on and use the WebAssembly compiler instead:
+
+```bash
+npm.cmd i --no-save @next/swc-wasm-nodejs@16.5.1
+npm.cmd run dev:wasm
+```
+
+It's slower on the first page load but otherwise identical. Vercel builds on Linux and is not affected.
 
 ## Deployment
 
@@ -158,6 +178,7 @@ Secrets live only in Vercel environment variables and GitHub Actions secrets; th
 - Certificate image gallery with lightbox once files are uploaded
 - Blog / write-ups section from MDX
 - Lighthouse CI budget in the CI workflow
+- Vercel preview deployments: a protection-bypass secret so the smoke test can also run on PR previews
 - If LinkedIn approves API access: replace the issue form with an OAuth-based importer
 
 ## Licence

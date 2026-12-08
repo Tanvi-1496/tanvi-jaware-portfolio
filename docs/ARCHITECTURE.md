@@ -17,6 +17,7 @@
 │   ├─ /api/github   GET  (ISR-cached JSON)                 │
 │   ├─ /api/leetcode GET  (ISR-cached JSON)                 │
 │   ├─ /api/activity GET  (ISR-cached JSON)                 │
+│   ├─ /api/pipeline GET  (this repo's Actions runs)        │
 │   ├─ /api/contact  POST → Resend                          │
 │   ├─ /api/assistant POST → Gemini (optional)              │
 │   ├─ /api/revalidate POST (bearer secret)                 │
@@ -27,7 +28,8 @@
 │ content/   ← hand-edited JSON / Markdown (validated)      │
 │ data/      ← snapshots written by sync-data workflow      │
 │ src/lib/integrations/  ← framework-free API clients       │
-│ .github/workflows/  ci · sync-data · publish-update       │
+│ .github/workflows/  ci · smoke-test · sync-data ·         │
+│                     publish-update · link-check           │
 └───────────────────────────────────────────────────────────┘
 ```
 
@@ -59,6 +61,7 @@ The previous live site (a Create React App build in `Tanvi-1496/portfolio`) made
 | GitHub repos and events | ISR, hourly (or instantly via `/api/revalidate`) | `data/github.json`, refreshed every 6 h by Actions |
 | GitHub contribution calendar | needs `GITHUB_TOKEN` on Vercel | Snapshot (the Action has a token) |
 | LeetCode | ISR, hourly | `data/leetcode.json`, every 6 h |
+| Pipeline runs (this repo) | ISR, hourly | `data/pipeline.json`, every 6 h |
 | Updates / content | on deploy (git push) | n/a |
 
 `data/github.json` was initially seeded with only repository names and last-commit dates (`"seed": true`). The first sync run or Vercel build replaces it with full API data.
@@ -76,3 +79,14 @@ The previous live site (a Create React App build in `Tanvi-1496/portfolio`) made
 - Type: Fraunces (display serif, echoing the signature on the portrait), Inter (body), JetBrains Mono (labels and data).
 - Data colours: the Easy/Medium/Hard palette was validated for colour-vision deficiency and contrast in both themes; heatmaps use a single-hue sequential violet ramp, with a table view for screen readers.
 - Motion: one subtle particle canvas (30 fps cap, pauses off-screen), gentle reveal-on-scroll, all disabled under `prefers-reduced-motion`.
+
+## Delivery pipeline
+
+```
+git push ─▶ CI (typecheck · tests · build · audit · gitleaks)
+        └▶ Vercel build ─▶ production ─▶ deployment_status ─▶ smoke test (12 checks on the live URL)
+every 6 h ─▶ sync-data ─▶ commits snapshots ─▶ Vercel redeploy ─▶ smoke test
+weekly    ─▶ link-check ─▶ opens an issue only when something is broken
+```
+
+The smoke test also compares the `commit` reported by `/api/health` with the commit that triggered the deployment, so it proves the new version is the one being served.

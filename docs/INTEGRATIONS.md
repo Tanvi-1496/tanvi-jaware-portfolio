@@ -12,6 +12,10 @@
 
 GitHub → Settings → Developer settings → Fine-grained tokens → *Generate new token* → **Repository access: Public repositories (read-only)**, no extra permissions → paste it into Vercel as `GITHUB_TOKEN` and into the repo's Actions secrets as `GH_PUBLIC_DATA_TOKEN`. Never commit it or paste it into a chat.
 
+### This site's own pipeline
+
+`GET /repos/Tanvi-1496/tanvi-jaware-portfolio/actions/runs` (public, no token needed) powers *How this site ships*. Only run metadata is used: workflow name, status, commit headline, timing. Dependabot jobs and pull-request runs are filtered out, so the panel shows what actually ships the site. Snapshot: `data/pipeline.json` (the sync workflow has `actions: read` for this).
+
 ## LeetCode
 
 LeetCode publishes **no official, documented API**. The options considered:
