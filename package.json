@@ -9,16 +9,19 @@
   },
   "scripts": {
     "dev": "next dev",
+    "dev:wasm": "node scripts/dev-wasm.mjs",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "sync:data": "node scripts/sync-data.ts",
+    "smoke": "node scripts/smoke-test.mjs",
     "new:update": "node scripts/new-update.mjs",
     "predev": "node scripts/build-content.mjs",
     "prebuild": "node scripts/build-content.mjs",
     "pretest": "node scripts/build-content.mjs",
-    "pretypecheck": "node scripts/build-content.mjs"
+    "pretypecheck": "node scripts/build-content.mjs",
+    "predev:wasm": "node scripts/build-content.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.1",

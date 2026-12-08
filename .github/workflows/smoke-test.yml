@@ -1,0 +1,36 @@
+name: Post-deploy smoke test
+
+# Vercel reports each deployment back to GitHub as a deployment status.
+# When a production deployment succeeds, test the live URL: pages, APIs,
+# security headers, SEO files, 404 handling, and that the new commit is live.
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL to test (e.g. https://tanvi-jaware-portfolio.vercel.app)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    # Only successful production deployments: Vercel previews are protected by
+    # Vercel Authentication by default, so an anonymous request would get 401.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Smoke test
+        env:
+          TARGET_URL: ${{ github.event.inputs.url || vars.SITE_URL || github.event.deployment_status.environment_url || github.event.deployment_status.target_url }}
+          EXPECTED_SHA: ${{ github.event_name == 'deployment_status' && github.event.deployment.sha || '' }}
+        run: node scripts/smoke-test.mjs "$TARGET_URL"

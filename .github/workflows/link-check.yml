@@ -1,0 +1,52 @@
+name: Link check
+
+# Weekly check of every external link in the site's content and docs.
+# A broken link opens (or updates) one issue labelled "link-check" instead of failing silently.
+on:
+  schedule:
+    - cron: "41 3 * * 1" # Mondays, 03:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # LinkedIn answers bots with HTTP 999 and LeetCode with 403, so those are
+          # excluded rather than reported as false positives (see .lycheeignore).
+          args: >-
+            --no-progress --max-concurrency 4 --max-retries 2 --timeout 20
+            --accept 200,204,206,301,302,308,429
+            './content/**/*.json' './content/**/*.md' './README.md' './docs/*.md'
+          output: ./lychee-report.md
+          fail: false
+
+      - name: Open or update an issue on failure
+        if: steps.lychee.outputs.exit_code != '0'
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require("fs");
+            const body = `Broken links found by the weekly link check ([run](${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID})).\n\n` +
+              fs.readFileSync("lychee-report.md", "utf8").slice(0, 60000);
+            const { owner, repo } = context.repo;
+            const open = await github.rest.issues.listForRepo({ owner, repo, state: "open", labels: "link-check", per_page: 1 });
+            if (open.data.length) {
+              await github.rest.issues.update({ owner, repo, issue_number: open.data[0].number, body });
+            } else {
+              await github.rest.issues.create({ owner, repo, title: "Broken links found", body, labels: ["link-check"] });
+            }
+
+      - name: All links OK
+        if: steps.lychee.outputs.exit_code == '0'
+        run: echo "All links OK."

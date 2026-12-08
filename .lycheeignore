@@ -1,0 +1,9 @@
+# Sites that block automated requests (not broken links)
+^https?://(www\.)?linkedin\.com/
+^https?://(www\.)?leetcode\.com/
+# Placeholders in docs
+your-domain
+<your-domain>
+localhost
+^https?://tanvi-jaware-portfolio\.vercel\.app
+^mailto:
