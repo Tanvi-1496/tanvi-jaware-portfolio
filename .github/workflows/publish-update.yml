@@ -1,0 +1,93 @@
+name: Publish update from issue
+
+# Turns a "Publish an update" issue (e.g. a new LinkedIn post) into
+# content/updates/<date>-<slug>.md, commits it, and closes the issue.
+# The push triggers a Vercel production deployment.
+#
+# Security: only the repository owner can publish. Issue text is never
+# interpolated into shell commands; it is parsed in JavaScript and validated.
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publish-update
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.event.issue.state == 'open' &&
+      github.event.issue.user.login == github.repository_owner &&
+      (contains(github.event.issue.labels.*.name, 'update') || startsWith(github.event.issue.title, '[Update]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create update file from issue form
+        id: create
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const body = context.payload.issue.body || "";
+            // Issue forms render as "### Label\n\nvalue" blocks.
+            const fields = {};
+            for (const block of body.split(/^### /m).slice(1)) {
+              const [label, ...rest] = block.split("\n");
+              const value = rest.join("\n").trim();
+              fields[label.trim().toLowerCase()] = value === "_No response_" ? "" : value;
+            }
+            const sources = ["linkedin", "achievement", "project", "certification", "portfolio", "talk", "other"];
+            const title = (fields["title"] || "").trim();
+            const source = (fields["type"] || "linkedin").trim().toLowerCase().split(" ")[0];
+            const url = (fields["link"] || "").trim();
+            const date = (fields["date"] || new Date().toISOString().slice(0, 10)).trim();
+            const tags = (fields["tags"] || "").split(",").map((t) => t.trim()).filter(Boolean).slice(0, 8);
+            const summary = (fields["summary"] || "").trim();
+
+            const errors = [];
+            if (title.length < 3 || title.length > 160) errors.push("Title must be 3–160 characters.");
+            if (!sources.includes(source)) errors.push(`Type must be one of: ${sources.join(", ")}.`);
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || isNaN(Date.parse(date))) errors.push("Date must be YYYY-MM-DD.");
+            if (url && !/^https:\/\/[^\s]+$/.test(url)) errors.push("Link must be an https:// URL.");
+            if (summary.length > 4000) errors.push("Summary must be under 4,000 characters.");
+            if (errors.length) {
+              await github.rest.issues.createComment({ ...context.repo, issue_number: context.issue.number, body: "⚠️ Couldn't publish:\n\n- " + errors.join("\n- ") + "\n\nEdit the issue to retry. Saving the edit re-runs this workflow." });
+              core.setFailed(errors.join(" "));
+              return;
+            }
+
+            const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "update";
+            const file = `content/updates/${date}-${slug}.md`;
+            const q = (s) => JSON.stringify(s); // JSON strings are valid YAML scalars
+            const md = ["---", `title: ${q(title)}`, `date: ${q(date)}`, `source: ${source}`, `url: ${url ? q(url) : "null"}`, `tags: ${JSON.stringify(tags)}`, "---", summary, ""].join("\n");
+            fs.writeFileSync(file, md);
+            core.setOutput("file", file);
+            core.setOutput("title", title);
+
+      - name: Validate content
+        run: npm ci --ignore-scripts && node scripts/build-content.mjs
+
+      - name: Commit
+        env:
+          FILE: ${{ steps.create.outputs.file }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "portfolio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$FILE"
+          git commit -m "content: publish update from #$ISSUE"
+          git push
+
+      - name: Close issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({ ...context.repo, issue_number: context.issue.number, body: "✅ Published. Vercel will deploy it in about a minute." });
+            await github.rest.issues.update({ ...context.repo, issue_number: context.issue.number, state: "closed", state_reason: "completed" });

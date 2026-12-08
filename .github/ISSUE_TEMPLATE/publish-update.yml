@@ -1,0 +1,57 @@
+name: 📣 Publish an update
+description: Add a LinkedIn post, achievement, certification or project news to the portfolio. Only the repository owner can publish.
+title: "[Update] "
+labels: ["update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and submit. A GitHub Action turns it into a content file, commits it and closes the issue, and Vercel deploys the site.
+        Tip: for a LinkedIn post, paste the post's URL (**… → Copy link to post**) and a short summary.
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: Completed the AWS Cloud Practitioner course
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - linkedin
+        - achievement
+        - certification
+        - project
+        - talk
+        - portfolio
+        - other
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: LinkedIn post URL or other https:// link (optional)
+      placeholder: https://www.linkedin.com/posts/tanvijaware_...
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      description: YYYY-MM-DD. Leave empty for today.
+      placeholder: "2026-12-08"
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Comma-separated (optional)
+      placeholder: DevOps, Kubernetes
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: A few sentences shown on the card. Plain text.
+    validations:
+      required: true

@@ -1,0 +1,58 @@
+name: Sync live data
+
+# Refreshes the fallback snapshots in /data from GitHub and LeetCode.
+# The live site already fetches fresh data hourly (ISR); these snapshots are what
+# it serves if an upstream API is down, and they keep the repo history auditable.
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours, off the top of the hour
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+
+      - name: Fetch GitHub & LeetCode data
+        run: node scripts/sync-data.ts
+        env:
+          # Optional fine-grained PAT (public data only) for the contribution calendar.
+          # Falls back to the workflow token, which is enough for public REST data.
+          GITHUB_TOKEN: ${{ secrets.GH_PUBLIC_DATA_TOKEN || github.token }}
+
+      - name: Commit changed snapshots
+        id: commit
+        run: |
+          if git diff --quiet -- data/github.json data/leetcode.json; then
+            echo "No changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "portfolio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/github.json data/leetcode.json
+          git commit -m "chore(data): sync GitHub & LeetCode snapshots"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Refresh the live site (on-demand ISR)
+        if: env.SITE_URL != '' && env.REVALIDATE_SECRET != ''
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          REVALIDATE_SECRET: ${{ secrets.REVALIDATE_SECRET }}
+        run: |
+          curl -fsS -X POST "$SITE_URL/api/revalidate" -H "Authorization: Bearer $REVALIDATE_SECRET" || echo "::warning::Revalidation call failed"
