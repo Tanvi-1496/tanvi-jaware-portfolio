@@ -31,7 +31,7 @@ jobs:
 
       - name: Create update file from issue form
         id: create
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             const fs = require("fs");
@@ -86,7 +86,7 @@ jobs:
           git push
 
       - name: Close issue
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             await github.rest.issues.createComment({ ...context.repo, issue_number: context.issue.number, body: "✅ Published. Vercel will deploy it in about a minute." });
