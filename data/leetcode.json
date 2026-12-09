@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-08T16:10:41.738Z",
+  "fetchedAt": "2026-12-09T03:44:14.515Z",
   "username": "Tanvi_1496",
   "ranking": 680827,
   "solved": {
-    "all": 249,
-    "easy": 123,
+    "all": 250,
+    "easy": 124,
     "medium": 111,
     "hard": 15
   },
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 87.5,
   "streak": 62,
-  "activeDays": 158,
+  "activeDays": 159,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -175,9 +175,15 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 3,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
   },
   "recent": [
+    {
+      "title": "Largest Triangle Area",
+      "slug": "largest-triangle-area",
+      "timestamp": 1796762738
+    },
     {
       "title": "Partition List",
       "slug": "partition-list",
@@ -212,17 +218,12 @@
       "title": "Nim Game",
       "slug": "nim-game",
       "timestamp": 1796321676
-    },
-    {
-      "title": "Top Travellers",
-      "slug": "top-travellers",
-      "timestamp": 1796238550
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 172
+      "solved": 173
     },
     {
       "name": "MySQL",

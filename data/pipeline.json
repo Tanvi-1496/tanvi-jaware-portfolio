@@ -1,26 +1,55 @@
 {
-  "fetchedAt": "2026-12-08T16:58:16.506Z",
+  "fetchedAt": "2026-12-09T03:44:15.489Z",
   "repo": "Tanvi-1496/tanvi-jaware-portfolio",
   "workflows": [
     {
+      "workflow": "Sync live data",
+      "last": {
+        "id": 48223084128,
+        "workflow": "Sync live data",
+        "title": "Sync live data",
+        "state": "running",
+        "event": "schedule",
+        "branch": "main",
+        "sha": "38f21c6",
+        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/48223084128",
+        "startedAt": "2026-12-09T03:43:53Z",
+        "durationSec": null
+      },
+      "completed": 0,
+      "successRate": null
+    },
+    {
       "workflow": "CI",
       "last": {
-        "id": 48109439903,
+        "id": 48113082467,
         "workflow": "CI",
-        "title": "fix(scripts): resolve paths with fileURLToPath so they work on Windows",
+        "title": "docs: add pipeline panel and command palette screenshots",
         "state": "success",
         "event": "push",
         "branch": "main",
-        "sha": "45d32c5",
-        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/48109439903",
-        "startedAt": "2026-12-08T16:43:18Z",
-        "durationSec": 38
+        "sha": "38f21c6",
+        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/48113082467",
+        "startedAt": "2026-12-08T17:01:03Z",
+        "durationSec": 39
       },
-      "completed": 3,
-      "successRate": 0.6666666666666666
+      "completed": 4,
+      "successRate": 0.75
     }
   ],
   "recent": [
+    {
+      "id": 48113082467,
+      "workflow": "CI",
+      "title": "docs: add pipeline panel and command palette screenshots",
+      "state": "success",
+      "event": "push",
+      "branch": "main",
+      "sha": "38f21c6",
+      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/48113082467",
+      "startedAt": "2026-12-08T17:01:03Z",
+      "durationSec": 39
+    },
     {
       "id": 48109439903,
       "workflow": "CI",
