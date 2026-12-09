@@ -1,12 +1,27 @@
 {
-  "fetchedAt": "2026-12-09T03:44:14.287Z",
+  "fetchedAt": "2026-12-09T20:55:50.827Z",
   "username": "Tanvi-1496",
   "profile": {
-    "publicRepos": 35,
+    "publicRepos": 36,
     "followers": 0,
     "avatarUrl": "https://avatars.githubusercontent.com/u/228542240?v=4"
   },
   "repos": [
+    {
+      "name": "Incident-Response-Agent-for-Cloud-Ops",
+      "url": "https://github.com/Tanvi-1496/Incident-Response-Agent-for-Cloud-Ops",
+      "description": "AI-powered CloudOps platform using multi-agent systems for intelligent incident detection, root cause analysis, and safe automated remediation.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-12-09T15:19:00Z",
+      "pushedAt": "2026-12-09T20:27:09Z",
+      "updatedAt": "2026-12-09T16:58:00Z",
+      "isFork": false,
+      "isArchived": false
+    },
     {
       "name": "tanvi-jaware-portfolio",
       "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio",
@@ -15,10 +30,10 @@
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "homepage": null,
+      "homepage": "https://tanvi-jaware-portfolio.vercel.app",
       "createdAt": "2026-12-08T16:31:09Z",
-      "pushedAt": "2026-12-08T17:02:01Z",
-      "updatedAt": "2026-12-08T16:35:00Z",
+      "pushedAt": "2026-12-09T03:44:16Z",
+      "updatedAt": "2026-12-09T14:51:00Z",
       "isFork": false,
       "isArchived": false
     },
@@ -475,6 +490,15 @@
   ],
   "events": [
     {
+      "id": "gh-push-tanvi-jaware-portfolio:2026-12-08",
+      "kind": "push",
+      "repo": "tanvi-jaware-portfolio",
+      "title": "Pushed 1 commit to tanvi-jaware-portfolio",
+      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/commits",
+      "createdAt": "2026-12-08T16:43:17Z",
+      "count": 1
+    },
+    {
       "id": "gh-push-SkillSwap-Learn.-Mentor.-Grow.:2026-11-12",
       "kind": "push",
       "repo": "SkillSwap-Learn.-Mentor.-Grow.",
@@ -499,19 +523,10 @@
       "title": "Opened PR #2 in SkillSwap-Learn.-Mentor.-Grow.",
       "url": "https://github.com/Tanvi-1496/SkillSwap-Learn.-Mentor.-Grow.",
       "createdAt": "2026-11-10T15:53:19Z"
-    },
-    {
-      "id": "gh-push-SkillSwap-Learn.-Mentor.-Grow.:2026-11-08",
-      "kind": "push",
-      "repo": "SkillSwap-Learn.-Mentor.-Grow.",
-      "title": "Pushed 1 commit to SkillSwap-Learn.-Mentor.-Grow.",
-      "url": "https://github.com/Tanvi-1496/SkillSwap-Learn.-Mentor.-Grow./commits",
-      "createdAt": "2026-11-08T11:58:43Z",
-      "count": 1
     }
   ],
   "contributions": {
-    "total": 207,
+    "total": 276,
     "weeks": [
       [
         {
@@ -2088,7 +2103,7 @@
         },
         {
           "date": "2026-12-09",
-          "count": 0
+          "count": 69
         }
       ]
     ]

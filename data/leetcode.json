@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-09T03:44:14.515Z",
+  "fetchedAt": "2026-12-09T20:55:51.127Z",
   "username": "Tanvi_1496",
-  "ranking": 680827,
+  "ranking": 677783,
   "solved": {
-    "all": 250,
-    "easy": 124,
+    "all": 251,
+    "easy": 125,
     "medium": 111,
     "hard": 15
   },
@@ -14,9 +14,9 @@
     "medium": 2160,
     "hard": 999
   },
-  "acceptanceRate": 87.5,
+  "acceptanceRate": 87.6,
   "streak": 62,
-  "activeDays": 159,
+  "activeDays": 160,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -176,9 +176,15 @@
     "2026-12-05": 1,
     "2026-12-06": 3,
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1
   },
   "recent": [
+    {
+      "title": "Minimum Number of Moves to Seat Everyone",
+      "slug": "minimum-number-of-moves-to-seat-everyone",
+      "timestamp": 1796847309
+    },
     {
       "title": "Largest Triangle Area",
       "slug": "largest-triangle-area",
@@ -213,17 +219,12 @@
       "title": "Can I Win",
       "slug": "can-i-win",
       "timestamp": 1796419357
-    },
-    {
-      "title": "Nim Game",
-      "slug": "nim-game",
-      "timestamp": 1796321676
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 173
+      "solved": 174
     },
     {
       "name": "MySQL",
