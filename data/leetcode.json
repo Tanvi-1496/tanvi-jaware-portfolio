@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-12T05:52:27.284Z",
+  "fetchedAt": "2026-12-12T22:09:00.084Z",
   "username": "Tanvi_1496",
-  "ranking": 674890,
+  "ranking": 667976,
   "solved": {
-    "all": 253,
-    "easy": 127,
+    "all": 254,
+    "easy": 128,
     "medium": 111,
     "hard": 15
   },
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 87.7,
   "streak": 62,
-  "activeDays": 161,
+  "activeDays": 162,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -178,9 +178,15 @@
     "2026-12-07": 1,
     "2026-12-08": 1,
     "2026-12-09": 1,
-    "2026-12-11": 2
+    "2026-12-11": 2,
+    "2026-12-12": 1
   },
   "recent": [
+    {
+      "title": "Convert Sorted Array to Binary Search Tree",
+      "slug": "convert-sorted-array-to-binary-search-tree",
+      "timestamp": 1797113171
+    },
     {
       "title": "Sort the People",
       "slug": "sort-the-people",
@@ -215,17 +221,12 @@
       "title": "Remove Linked List Elements",
       "slug": "remove-linked-list-elements",
       "timestamp": 1796551794
-    },
-    {
-      "title": "Subtract the Product and Sum of Digits of an Integer",
-      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
-      "timestamp": 1796550269
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 176
+      "solved": 177
     },
     {
       "name": "MySQL",
