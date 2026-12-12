@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-10T14:28:13.018Z",
+  "fetchedAt": "2026-12-12T05:52:27.284Z",
   "username": "Tanvi_1496",
-  "ranking": 674563,
+  "ranking": 674890,
   "solved": {
-    "all": 251,
-    "easy": 125,
+    "all": 253,
+    "easy": 127,
     "medium": 111,
     "hard": 15
   },
@@ -14,9 +14,9 @@
     "medium": 2160,
     "hard": 999
   },
-  "acceptanceRate": 87.6,
+  "acceptanceRate": 87.7,
   "streak": 62,
-  "activeDays": 160,
+  "activeDays": 161,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -177,9 +177,20 @@
     "2026-12-06": 3,
     "2026-12-07": 1,
     "2026-12-08": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-11": 2
   },
   "recent": [
+    {
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "timestamp": 1796998828
+    },
+    {
+      "title": "Height Checker",
+      "slug": "height-checker",
+      "timestamp": 1796998465
+    },
     {
       "title": "Minimum Number of Moves to Seat Everyone",
       "slug": "minimum-number-of-moves-to-seat-everyone",
@@ -209,22 +220,12 @@
       "title": "Subtract the Product and Sum of Digits of an Integer",
       "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
       "timestamp": 1796550269
-    },
-    {
-      "title": "Divisor Game",
-      "slug": "divisor-game",
-      "timestamp": 1796504699
-    },
-    {
-      "title": "Can I Win",
-      "slug": "can-i-win",
-      "timestamp": 1796419357
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 174
+      "solved": 176
     },
     {
       "name": "MySQL",

@@ -1,12 +1,27 @@
 {
-  "fetchedAt": "2026-12-11T09:14:36.759Z",
+  "fetchedAt": "2026-12-12T05:52:27.055Z",
   "username": "Tanvi-1496",
   "profile": {
-    "publicRepos": 36,
+    "publicRepos": 37,
     "followers": 0,
     "avatarUrl": "https://avatars.githubusercontent.com/u/228542240?v=4"
   },
   "repos": [
+    {
+      "name": "FraudNet-AI",
+      "url": "https://github.com/Tanvi-1496/FraudNet-AI",
+      "description": "An AI-powered financial fraud detection platform using Graph Neural Networks (GraphSAGE & GAT) to identify suspicious transactions, uncover coordinated fraud rings, and deliver explainable risk insights through interactive graph analytics.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-12-11T18:58:43Z",
+      "pushedAt": "2026-12-11T19:38:08Z",
+      "updatedAt": "2026-12-12T04:09:01Z",
+      "isFork": false,
+      "isArchived": false
+    },
     {
       "name": "tanvi-jaware-portfolio",
       "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio",
@@ -17,7 +32,7 @@
       "topics": [],
       "homepage": "https://tanvi-jaware-portfolio.vercel.app",
       "createdAt": "2026-12-08T16:31:09Z",
-      "pushedAt": "2026-12-10T14:28:15Z",
+      "pushedAt": "2026-12-11T09:14:39Z",
       "updatedAt": "2026-12-09T14:51:00Z",
       "isFork": false,
       "isArchived": false
@@ -529,14 +544,14 @@
       "id": "gh-push-SkillSwap-Learn.-Mentor.-Grow.:2026-11-10",
       "kind": "push",
       "repo": "SkillSwap-Learn.-Mentor.-Grow.",
-      "title": "Pushed 7 commits to SkillSwap-Learn.-Mentor.-Grow.",
+      "title": "Pushed 2 commits to SkillSwap-Learn.-Mentor.-Grow.",
       "url": "https://github.com/Tanvi-1496/SkillSwap-Learn.-Mentor.-Grow./commits",
       "createdAt": "2026-11-10T18:15:03Z",
-      "count": 7
+      "count": 2
     }
   ],
   "contributions": {
-    "total": 296,
+    "total": 300,
     "weeks": [
       [
         {
@@ -2121,7 +2136,11 @@
         },
         {
           "date": "2026-12-11",
-          "count": 0
+          "count": 1
+        },
+        {
+          "date": "2026-12-12",
+          "count": 3
         }
       ]
     ]
