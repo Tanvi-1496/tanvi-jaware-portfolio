@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-12T22:09:00.801Z",
+  "fetchedAt": "2026-12-13T13:27:11.694Z",
   "repo": "Tanvi-1496/tanvi-jaware-portfolio",
   "workflows": [
     {
       "workflow": "Sync live data",
       "last": {
-        "id": 49032514151,
+        "id": 49115325084,
         "workflow": "Sync live data",
         "title": "Sync live data",
         "state": "running",
         "event": "schedule",
         "branch": "main",
-        "sha": "95fd768",
-        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/49032514151",
-        "startedAt": "2026-12-12T22:08:45Z",
+        "sha": "f86aa60",
+        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/49115325084",
+        "startedAt": "2026-12-13T13:26:53Z",
         "durationSec": null
       },
-      "completed": 5,
+      "completed": 6,
       "successRate": 1
     },
     {
@@ -38,6 +38,18 @@
     }
   ],
   "recent": [
+    {
+      "id": 49032514151,
+      "workflow": "Sync live data",
+      "title": "Sync live data",
+      "state": "success",
+      "event": "schedule",
+      "branch": "main",
+      "sha": "95fd768",
+      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/49032514151",
+      "startedAt": "2026-12-12T22:08:45Z",
+      "durationSec": 19
+    },
     {
       "id": 48938499138,
       "workflow": "Sync live data",
@@ -109,18 +121,6 @@
       "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/48113082467",
       "startedAt": "2026-12-08T17:01:03Z",
       "durationSec": 39
-    },
-    {
-      "id": 48109439903,
-      "workflow": "CI",
-      "title": "fix(scripts): resolve paths with fileURLToPath so they work on Windows",
-      "state": "success",
-      "event": "push",
-      "branch": "main",
-      "sha": "45d32c5",
-      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/48109439903",
-      "startedAt": "2026-12-08T16:43:18Z",
-      "durationSec": 38
     }
   ]
 }
