@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-13T13:27:11.694Z",
+  "fetchedAt": "2026-12-14T07:51:56.428Z",
   "repo": "Tanvi-1496/tanvi-jaware-portfolio",
   "workflows": [
     {
       "workflow": "Sync live data",
       "last": {
-        "id": 49115325084,
+        "id": 49238829327,
         "workflow": "Sync live data",
         "title": "Sync live data",
         "state": "running",
         "event": "schedule",
         "branch": "main",
-        "sha": "f86aa60",
-        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/49115325084",
-        "startedAt": "2026-12-13T13:26:53Z",
+        "sha": "c067b2b",
+        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/49238829327",
+        "startedAt": "2026-12-14T07:51:37Z",
         "durationSec": null
       },
-      "completed": 6,
+      "completed": 7,
       "successRate": 1
     },
     {
@@ -38,6 +38,18 @@
     }
   ],
   "recent": [
+    {
+      "id": 49115325084,
+      "workflow": "Sync live data",
+      "title": "Sync live data",
+      "state": "success",
+      "event": "schedule",
+      "branch": "main",
+      "sha": "f86aa60",
+      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/49115325084",
+      "startedAt": "2026-12-13T13:26:53Z",
+      "durationSec": 22
+    },
     {
       "id": 49032514151,
       "workflow": "Sync live data",
@@ -109,18 +121,6 @@
       "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/48223084128",
       "startedAt": "2026-12-09T03:43:53Z",
       "durationSec": 27
-    },
-    {
-      "id": 48113082467,
-      "workflow": "CI",
-      "title": "docs: add pipeline panel and command palette screenshots",
-      "state": "success",
-      "event": "push",
-      "branch": "main",
-      "sha": "38f21c6",
-      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/48113082467",
-      "startedAt": "2026-12-08T17:01:03Z",
-      "durationSec": 39
     }
   ]
 }
