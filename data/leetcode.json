@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-13T13:27:10.835Z",
+  "fetchedAt": "2026-12-15T10:04:44.797Z",
   "username": "Tanvi_1496",
-  "ranking": 664834,
+  "ranking": 665152,
   "solved": {
-    "all": 254,
+    "all": 255,
     "easy": 128,
-    "medium": 111,
+    "medium": 112,
     "hard": 15
   },
   "totals": {
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 87.7,
   "streak": 62,
-  "activeDays": 162,
+  "activeDays": 163,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -179,9 +179,15 @@
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-11": 2,
-    "2026-12-12": 1
+    "2026-12-12": 1,
+    "2026-12-14": 1
   },
   "recent": [
+    {
+      "title": "Task Scheduler",
+      "slug": "task-scheduler",
+      "timestamp": 1797280058
+    },
     {
       "title": "Convert Sorted Array to Binary Search Tree",
       "slug": "convert-sorted-array-to-binary-search-tree",
@@ -216,17 +222,12 @@
       "title": "Find the Losers of the Circular Game",
       "slug": "find-the-losers-of-the-circular-game",
       "timestamp": 1796552188
-    },
-    {
-      "title": "Remove Linked List Elements",
-      "slug": "remove-linked-list-elements",
-      "timestamp": 1796551794
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 177
+      "solved": 178
     },
     {
       "name": "MySQL",
