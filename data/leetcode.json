@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-15T10:04:44.797Z",
+  "fetchedAt": "2026-12-16T05:56:09.042Z",
   "username": "Tanvi_1496",
-  "ranking": 665152,
+  "ranking": 662049,
   "solved": {
-    "all": 255,
-    "easy": 128,
+    "all": 256,
+    "easy": 129,
     "medium": 112,
     "hard": 15
   },
   "totals": {
-    "all": 4142,
+    "all": 4143,
     "easy": 980,
     "medium": 2162,
-    "hard": 1000
+    "hard": 1001
   },
-  "acceptanceRate": 87.7,
+  "acceptanceRate": 87.8,
   "streak": 62,
-  "activeDays": 163,
+  "activeDays": 164,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -180,9 +180,15 @@
     "2026-12-09": 1,
     "2026-12-11": 2,
     "2026-12-12": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
   },
   "recent": [
+    {
+      "title": "Kth Largest Element in a Stream",
+      "slug": "kth-largest-element-in-a-stream",
+      "timestamp": 1797345206
+    },
     {
       "title": "Task Scheduler",
       "slug": "task-scheduler",
@@ -217,17 +223,12 @@
       "title": "Partition List",
       "slug": "partition-list",
       "timestamp": 1796655538
-    },
-    {
-      "title": "Find the Losers of the Circular Game",
-      "slug": "find-the-losers-of-the-circular-game",
-      "timestamp": 1796552188
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 178
+      "solved": 179
     },
     {
       "name": "MySQL",
