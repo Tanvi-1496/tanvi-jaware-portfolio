@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-16T17:13:30.134Z",
+  "fetchedAt": "2026-12-17T00:03:33.708Z",
   "username": "Tanvi_1496",
   "ranking": 658947,
   "solved": {
-    "all": 256,
-    "easy": 129,
+    "all": 257,
+    "easy": 130,
     "medium": 112,
     "hard": 15
   },
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 87.8,
   "streak": 62,
-  "activeDays": 164,
+  "activeDays": 165,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -181,9 +181,15 @@
     "2026-12-11": 2,
     "2026-12-12": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 1
   },
   "recent": [
+    {
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "timestamp": 1797453946
+    },
     {
       "title": "Kth Largest Element in a Stream",
       "slug": "kth-largest-element-in-a-stream",
@@ -218,17 +224,12 @@
       "title": "Largest Triangle Area",
       "slug": "largest-triangle-area",
       "timestamp": 1796762738
-    },
-    {
-      "title": "Partition List",
-      "slug": "partition-list",
-      "timestamp": 1796655538
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 179
+      "solved": 180
     },
     {
       "name": "MySQL",
