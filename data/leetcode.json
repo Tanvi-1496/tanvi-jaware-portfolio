@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-17T13:00:13.395Z",
+  "fetchedAt": "2026-12-17T22:03:17.412Z",
   "username": "Tanvi_1496",
   "ranking": 655894,
   "solved": {
-    "all": 257,
-    "easy": 130,
+    "all": 258,
+    "easy": 131,
     "medium": 112,
     "hard": 15
   },
@@ -14,9 +14,9 @@
     "medium": 2162,
     "hard": 1001
   },
-  "acceptanceRate": 87.8,
+  "acceptanceRate": 87.9,
   "streak": 62,
-  "activeDays": 165,
+  "activeDays": 166,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -182,9 +182,15 @@
     "2026-12-12": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-17": 2
   },
   "recent": [
+    {
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "timestamp": 1797537252
+    },
     {
       "title": "Ransom Note",
       "slug": "ransom-note",
@@ -219,17 +225,12 @@
       "title": "Minimum Number of Moves to Seat Everyone",
       "slug": "minimum-number-of-moves-to-seat-everyone",
       "timestamp": 1796847309
-    },
-    {
-      "title": "Largest Triangle Area",
-      "slug": "largest-triangle-area",
-      "timestamp": 1796762738
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 180
+      "solved": 181
     },
     {
       "name": "MySQL",
