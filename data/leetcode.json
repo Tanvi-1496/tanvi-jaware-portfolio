@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-18T12:42:21.180Z",
+  "fetchedAt": "2026-12-18T21:57:49.291Z",
   "username": "Tanvi_1496",
   "ranking": 652725,
   "solved": {
-    "all": 258,
-    "easy": 131,
+    "all": 259,
+    "easy": 132,
     "medium": 112,
     "hard": 15
   },
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 87.9,
   "streak": 62,
-  "activeDays": 166,
+  "activeDays": 167,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -183,9 +183,15 @@
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-16": 1,
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 1
   },
   "recent": [
+    {
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "timestamp": 1797626885
+    },
     {
       "title": "Path Sum",
       "slug": "path-sum",
@@ -220,17 +226,12 @@
       "title": "Height Checker",
       "slug": "height-checker",
       "timestamp": 1796998465
-    },
-    {
-      "title": "Minimum Number of Moves to Seat Everyone",
-      "slug": "minimum-number-of-moves-to-seat-everyone",
-      "timestamp": 1796847309
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 181
+      "solved": 182
     },
     {
       "name": "MySQL",
