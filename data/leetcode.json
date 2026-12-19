@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-19T17:01:57.838Z",
+  "fetchedAt": "2026-12-19T21:16:29.415Z",
   "username": "Tanvi_1496",
   "ranking": 649625,
   "solved": {
-    "all": 259,
-    "easy": 132,
+    "all": 260,
+    "easy": 133,
     "medium": 112,
     "hard": 15
   },
@@ -14,9 +14,9 @@
     "medium": 2164,
     "hard": 1002
   },
-  "acceptanceRate": 87.9,
+  "acceptanceRate": 88,
   "streak": 62,
-  "activeDays": 167,
+  "activeDays": 168,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -184,9 +184,15 @@
     "2026-12-15": 1,
     "2026-12-16": 1,
     "2026-12-17": 2,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 1
   },
   "recent": [
+    {
+      "title": "Minimum Depth of Binary Tree",
+      "slug": "minimum-depth-of-binary-tree",
+      "timestamp": 1797709070
+    },
     {
       "title": "Pascal's Triangle",
       "slug": "pascals-triangle",
@@ -221,17 +227,12 @@
       "title": "Sort the People",
       "slug": "sort-the-people",
       "timestamp": 1796998828
-    },
-    {
-      "title": "Height Checker",
-      "slug": "height-checker",
-      "timestamp": 1796998465
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 182
+      "solved": 183
     },
     {
       "name": "MySQL",
