@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-20T12:13:00.733Z",
+  "fetchedAt": "2026-12-20T21:35:20.377Z",
   "username": "Tanvi_1496",
   "ranking": 646532,
   "solved": {
-    "all": 260,
-    "easy": 133,
+    "all": 261,
+    "easy": 134,
     "medium": 112,
     "hard": 15
   },
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 88,
   "streak": 62,
-  "activeDays": 168,
+  "activeDays": 169,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -185,9 +185,15 @@
     "2026-12-16": 1,
     "2026-12-17": 2,
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
   },
   "recent": [
+    {
+      "title": "X of a Kind in a Deck of Cards",
+      "slug": "x-of-a-kind-in-a-deck-of-cards",
+      "timestamp": 1797798563
+    },
     {
       "title": "Minimum Depth of Binary Tree",
       "slug": "minimum-depth-of-binary-tree",
@@ -222,17 +228,12 @@
       "title": "Convert Sorted Array to Binary Search Tree",
       "slug": "convert-sorted-array-to-binary-search-tree",
       "timestamp": 1797113171
-    },
-    {
-      "title": "Sort the People",
-      "slug": "sort-the-people",
-      "timestamp": 1796998828
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 183
+      "solved": 184
     },
     {
       "name": "MySQL",
