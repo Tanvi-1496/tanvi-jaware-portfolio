@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T21:16:29.155Z",
+  "fetchedAt": "2026-12-20T04:57:23.525Z",
   "username": "Tanvi-1496",
   "profile": {
     "publicRepos": 38,
@@ -17,7 +17,7 @@
       "topics": [],
       "homepage": "https://tanvi-jaware-portfolio.vercel.app",
       "createdAt": "2026-12-08T16:31:09Z",
-      "pushedAt": "2026-12-19T17:01:59Z",
+      "pushedAt": "2026-12-19T21:16:31Z",
       "updatedAt": "2026-12-09T14:51:00Z",
       "isFork": false,
       "isArchived": false
@@ -590,36 +590,6 @@
   "contributions": {
     "total": 318,
     "weeks": [
-      [
-        {
-          "date": "2025-12-14",
-          "count": 1
-        },
-        {
-          "date": "2025-12-15",
-          "count": 0
-        },
-        {
-          "date": "2025-12-16",
-          "count": 0
-        },
-        {
-          "date": "2025-12-17",
-          "count": 1
-        },
-        {
-          "date": "2025-12-18",
-          "count": 0
-        },
-        {
-          "date": "2025-12-19",
-          "count": 0
-        },
-        {
-          "date": "2025-12-20",
-          "count": 0
-        }
-      ],
       [
         {
           "date": "2025-12-21",
@@ -2177,6 +2147,12 @@
         },
         {
           "date": "2026-12-19",
+          "count": 0
+        }
+      ],
+      [
+        {
+          "date": "2026-12-20",
           "count": 0
         }
       ]
