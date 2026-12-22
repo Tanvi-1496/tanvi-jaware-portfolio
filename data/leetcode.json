@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-22T13:58:18.241Z",
+  "fetchedAt": "2026-12-22T23:05:03.013Z",
   "username": "Tanvi_1496",
   "ranking": 640633,
   "solved": {
-    "all": 262,
-    "easy": 135,
-    "medium": 112,
+    "all": 264,
+    "easy": 136,
+    "medium": 113,
     "hard": 15
   },
   "totals": {
@@ -14,9 +14,9 @@
     "medium": 2166,
     "hard": 1004
   },
-  "acceptanceRate": 88,
+  "acceptanceRate": 88.1,
   "streak": 62,
-  "activeDays": 170,
+  "activeDays": 171,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -187,9 +187,20 @@
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 2
   },
   "recent": [
+    {
+      "title": "Perfect Number",
+      "slug": "perfect-number",
+      "timestamp": 1797961874
+    },
+    {
+      "title": "Kth Smallest Element in a Sorted Matrix",
+      "slug": "kth-smallest-element-in-a-sorted-matrix",
+      "timestamp": 1797949424
+    },
     {
       "title": "Three Divisors",
       "slug": "three-divisors",
@@ -219,22 +230,12 @@
       "title": "Ransom Note",
       "slug": "ransom-note",
       "timestamp": 1797453946
-    },
-    {
-      "title": "Kth Largest Element in a Stream",
-      "slug": "kth-largest-element-in-a-stream",
-      "timestamp": 1797345206
-    },
-    {
-      "title": "Task Scheduler",
-      "slug": "task-scheduler",
-      "timestamp": 1797280058
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 185
+      "solved": 187
     },
     {
       "name": "MySQL",
