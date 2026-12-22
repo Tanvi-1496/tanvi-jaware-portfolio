@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-21T15:15:31.383Z",
+  "fetchedAt": "2026-12-22T00:33:26.191Z",
   "repo": "Tanvi-1496/tanvi-jaware-portfolio",
   "workflows": [
     {
       "workflow": "Sync live data",
       "last": {
-        "id": 50831562134,
+        "id": 50936085134,
         "workflow": "Sync live data",
         "title": "Sync live data",
         "state": "running",
         "event": "schedule",
         "branch": "main",
-        "sha": "51c1d4c",
-        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/50831562134",
-        "startedAt": "2026-12-21T15:15:06Z",
+        "sha": "3eae317",
+        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/50936085134",
+        "startedAt": "2026-12-22T00:33:02Z",
         "durationSec": null
       },
-      "completed": 27,
+      "completed": 28,
       "successRate": 1
     },
     {
@@ -50,11 +50,23 @@
         "startedAt": "2026-12-08T17:01:03Z",
         "durationSec": 39
       },
-      "completed": 2,
+      "completed": 1,
       "successRate": 1
     }
   ],
   "recent": [
+    {
+      "id": 50831562134,
+      "workflow": "Sync live data",
+      "title": "Sync live data",
+      "state": "success",
+      "event": "schedule",
+      "branch": "main",
+      "sha": "51c1d4c",
+      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/50831562134",
+      "startedAt": "2026-12-21T15:15:06Z",
+      "durationSec": 30
+    },
     {
       "id": 50787254825,
       "workflow": "Link check",
@@ -126,18 +138,6 @@
       "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/50583347136",
       "startedAt": "2026-12-20T04:57:09Z",
       "durationSec": 18
-    },
-    {
-      "id": 50540711423,
-      "workflow": "Sync live data",
-      "title": "Sync live data",
-      "state": "success",
-      "event": "schedule",
-      "branch": "main",
-      "sha": "d9acdb6",
-      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/50540711423",
-      "startedAt": "2026-12-19T21:16:06Z",
-      "durationSec": 28
     }
   ]
 }

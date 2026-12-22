@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-21T15:15:30.676Z",
+  "fetchedAt": "2026-12-22T00:33:25.570Z",
   "username": "Tanvi_1496",
   "ranking": 643527,
   "solved": {
-    "all": 261,
-    "easy": 134,
+    "all": 262,
+    "easy": 135,
     "medium": 112,
     "hard": 15
   },
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 88,
   "streak": 62,
-  "activeDays": 169,
+  "activeDays": 170,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -186,9 +186,15 @@
     "2026-12-17": 2,
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 1
   },
   "recent": [
+    {
+      "title": "Three Divisors",
+      "slug": "three-divisors",
+      "timestamp": 1797878371
+    },
     {
       "title": "X of a Kind in a Deck of Cards",
       "slug": "x-of-a-kind-in-a-deck-of-cards",
@@ -223,17 +229,12 @@
       "title": "Task Scheduler",
       "slug": "task-scheduler",
       "timestamp": 1797280058
-    },
-    {
-      "title": "Convert Sorted Array to Binary Search Tree",
-      "slug": "convert-sorted-array-to-binary-search-tree",
-      "timestamp": 1797113171
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 184
+      "solved": 185
     },
     {
       "name": "MySQL",
