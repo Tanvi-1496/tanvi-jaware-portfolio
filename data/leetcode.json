@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-24T13:50:28.264Z",
+  "fetchedAt": "2026-12-24T22:52:26.655Z",
   "username": "Tanvi_1496",
   "ranking": 634735,
   "solved": {
-    "all": 264,
+    "all": 265,
     "easy": 136,
-    "medium": 113,
+    "medium": 114,
     "hard": 15
   },
   "totals": {
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 88.1,
   "streak": 62,
-  "activeDays": 171,
+  "activeDays": 172,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -188,9 +188,15 @@
     "2026-12-19": 1,
     "2026-12-20": 1,
     "2026-12-21": 1,
-    "2026-12-22": 2
+    "2026-12-22": 2,
+    "2026-12-24": 1
   },
   "recent": [
+    {
+      "title": "Search in Rotated Sorted Array II",
+      "slug": "search-in-rotated-sorted-array-ii",
+      "timestamp": 1798122842
+    },
     {
       "title": "Perfect Number",
       "slug": "perfect-number",
@@ -225,17 +231,12 @@
       "title": "Path Sum",
       "slug": "path-sum",
       "timestamp": 1797537252
-    },
-    {
-      "title": "Ransom Note",
-      "slug": "ransom-note",
-      "timestamp": 1797453946
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 187
+      "solved": 188
     },
     {
       "name": "MySQL",
