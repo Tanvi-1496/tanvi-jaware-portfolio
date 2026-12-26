@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-26T12:59:27.136Z",
+  "fetchedAt": "2026-12-26T21:47:51.877Z",
   "username": "Tanvi_1496",
   "ranking": 628922,
   "solved": {
-    "all": 266,
-    "easy": 137,
+    "all": 267,
+    "easy": 138,
     "medium": 114,
     "hard": 15
   },
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 88.2,
   "streak": 62,
-  "activeDays": 173,
+  "activeDays": 174,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -190,9 +190,15 @@
     "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-24": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
   },
   "recent": [
+    {
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "timestamp": 1798308423
+    },
     {
       "title": "Word Pattern",
       "slug": "word-pattern",
@@ -227,17 +233,12 @@
       "title": "Minimum Depth of Binary Tree",
       "slug": "minimum-depth-of-binary-tree",
       "timestamp": 1797709070
-    },
-    {
-      "title": "Pascal's Triangle",
-      "slug": "pascals-triangle",
-      "timestamp": 1797626885
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 189
+      "solved": 190
     },
     {
       "name": "MySQL",

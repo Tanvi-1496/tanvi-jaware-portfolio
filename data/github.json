@@ -1,12 +1,27 @@
 {
-  "fetchedAt": "2026-12-26T12:59:26.852Z",
+  "fetchedAt": "2026-12-26T21:47:51.666Z",
   "username": "Tanvi-1496",
   "profile": {
-    "publicRepos": 38,
+    "publicRepos": 39,
     "followers": 0,
     "avatarUrl": "https://avatars.githubusercontent.com/u/228542240?v=4"
   },
   "repos": [
+    {
+      "name": "estora-real-estate-platform",
+      "url": "https://github.com/Tanvi-1496/estora-real-estate-platform",
+      "description": "Full-stack Indian real estate platform with property discovery, JWT authentication, booking management and AI-powered search.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-12-26T13:38:24Z",
+      "pushedAt": "2026-12-26T14:03:59Z",
+      "updatedAt": "2026-12-26T13:44:23Z",
+      "isFork": false,
+      "isArchived": false
+    },
     {
       "name": "tanvi-jaware-portfolio",
       "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio",
@@ -17,7 +32,7 @@
       "topics": [],
       "homepage": "https://tanvi-jaware-portfolio.vercel.app",
       "createdAt": "2026-12-08T16:31:09Z",
-      "pushedAt": "2026-12-26T05:51:32Z",
+      "pushedAt": "2026-12-26T12:59:28Z",
       "updatedAt": "2026-12-09T14:51:00Z",
       "isFork": false,
       "isArchived": false
@@ -588,7 +603,7 @@
     }
   ],
   "contributions": {
-    "total": 316,
+    "total": 319,
     "weeks": [
       [
         {
@@ -2177,7 +2192,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 0
+          "count": 3
         }
       ]
     ]
