@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-27T13:14:01.662Z",
+  "fetchedAt": "2026-12-27T22:14:57.564Z",
   "username": "Tanvi_1496",
   "ranking": 626181,
   "solved": {
-    "all": 267,
+    "all": 268,
     "easy": 138,
-    "medium": 114,
+    "medium": 115,
     "hard": 15
   },
   "totals": {
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 88.2,
   "streak": 62,
-  "activeDays": 174,
+  "activeDays": 175,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -191,9 +191,15 @@
     "2026-12-22": 2,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 1
   },
   "recent": [
+    {
+      "title": "Find K Pairs with Smallest Sums",
+      "slug": "find-k-pairs-with-smallest-sums",
+      "timestamp": 1798387402
+    },
     {
       "title": "Toggle Light Bulbs",
       "slug": "toggle-light-bulbs",
@@ -228,17 +234,12 @@
       "title": "X of a Kind in a Deck of Cards",
       "slug": "x-of-a-kind-in-a-deck-of-cards",
       "timestamp": 1797798563
-    },
-    {
-      "title": "Minimum Depth of Binary Tree",
-      "slug": "minimum-depth-of-binary-tree",
-      "timestamp": 1797709070
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 190
+      "solved": 191
     },
     {
       "name": "MySQL",
