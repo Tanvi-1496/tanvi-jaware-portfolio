@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-26T21:47:52.414Z",
+  "fetchedAt": "2026-12-27T05:42:48.061Z",
   "repo": "Tanvi-1496/tanvi-jaware-portfolio",
   "workflows": [
     {
       "workflow": "Sync live data",
       "last": {
-        "id": 52013465598,
+        "id": 52064277411,
         "workflow": "Sync live data",
         "title": "Sync live data",
         "state": "running",
         "event": "schedule",
         "branch": "main",
-        "sha": "92d372b",
-        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/52013465598",
-        "startedAt": "2026-12-26T21:47:32Z",
+        "sha": "781b0c1",
+        "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/52064277411",
+        "startedAt": "2026-12-27T05:42:29Z",
         "durationSec": null
       },
-      "completed": 34,
+      "completed": 35,
       "successRate": 1
     },
     {
@@ -33,11 +33,23 @@
         "startedAt": "2026-12-21T11:08:53Z",
         "durationSec": 19
       },
-      "completed": 2,
+      "completed": 1,
       "successRate": 1
     }
   ],
   "recent": [
+    {
+      "id": 52013465598,
+      "workflow": "Sync live data",
+      "title": "Sync live data",
+      "state": "success",
+      "event": "schedule",
+      "branch": "main",
+      "sha": "92d372b",
+      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/52013465598",
+      "startedAt": "2026-12-26T21:47:32Z",
+      "durationSec": 23
+    },
     {
       "id": 51951102389,
       "workflow": "Sync live data",
@@ -109,18 +121,6 @@
       "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/51681513942",
       "startedAt": "2026-12-24T22:51:43Z",
       "durationSec": 49
-    },
-    {
-      "id": 51598357887,
-      "workflow": "Sync live data",
-      "title": "Sync live data",
-      "state": "success",
-      "event": "schedule",
-      "branch": "main",
-      "sha": "a473c68",
-      "url": "https://github.com/Tanvi-1496/tanvi-jaware-portfolio/actions/runs/51598357887",
-      "startedAt": "2026-12-24T13:50:10Z",
-      "durationSec": 23
     }
   ]
 }
