@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-27T22:14:57.564Z",
+  "fetchedAt": "2026-12-28T22:26:20.775Z",
   "username": "Tanvi_1496",
-  "ranking": 626181,
+  "ranking": 623325,
   "solved": {
-    "all": 268,
+    "all": 269,
     "easy": 138,
-    "medium": 115,
+    "medium": 116,
     "hard": 15
   },
   "totals": {
@@ -14,9 +14,9 @@
     "medium": 2168,
     "hard": 1005
   },
-  "acceptanceRate": 88.2,
+  "acceptanceRate": 88.3,
   "streak": 62,
-  "activeDays": 175,
+  "activeDays": 176,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -192,9 +192,15 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
   },
   "recent": [
+    {
+      "title": "Count the Number of Computer Unlocking Permutations",
+      "slug": "count-the-number-of-computer-unlocking-permutations",
+      "timestamp": 1798493701
+    },
     {
       "title": "Find K Pairs with Smallest Sums",
       "slug": "find-k-pairs-with-smallest-sums",
@@ -229,17 +235,12 @@
       "title": "Three Divisors",
       "slug": "three-divisors",
       "timestamp": 1797878371
-    },
-    {
-      "title": "X of a Kind in a Deck of Cards",
-      "slug": "x-of-a-kind-in-a-deck-of-cards",
-      "timestamp": 1797798563
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 191
+      "solved": 192
     },
     {
       "name": "MySQL",
