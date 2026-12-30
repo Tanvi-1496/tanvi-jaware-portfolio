@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-30T06:21:27.910Z",
+  "fetchedAt": "2026-12-30T23:27:43.068Z",
   "username": "Tanvi_1496",
-  "ranking": 620587,
+  "ranking": 617761,
   "solved": {
-    "all": 270,
+    "all": 271,
     "easy": 139,
-    "medium": 116,
+    "medium": 117,
     "hard": 15
   },
   "totals": {
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 88.3,
   "streak": 62,
-  "activeDays": 177,
+  "activeDays": 178,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -194,9 +194,15 @@
     "2026-12-26": 1,
     "2026-12-27": 1,
     "2026-12-28": 1,
-    "2026-12-29": 1
+    "2026-12-29": 1,
+    "2026-12-30": 1
   },
   "recent": [
+    {
+      "title": "Design Twitter",
+      "slug": "design-twitter",
+      "timestamp": 1798668154
+    },
     {
       "title": "Same Tree",
       "slug": "same-tree",
@@ -231,17 +237,12 @@
       "title": "Perfect Number",
       "slug": "perfect-number",
       "timestamp": 1797961874
-    },
-    {
-      "title": "Kth Smallest Element in a Sorted Matrix",
-      "slug": "kth-smallest-element-in-a-sorted-matrix",
-      "timestamp": 1797949424
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 193
+      "solved": 194
     },
     {
       "name": "MySQL",
