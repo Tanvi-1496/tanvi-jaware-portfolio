@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-29T19:56:35.084Z",
+  "fetchedAt": "2026-12-30T06:21:27.910Z",
   "username": "Tanvi_1496",
   "ranking": 620587,
   "solved": {
-    "all": 269,
-    "easy": 138,
+    "all": 270,
+    "easy": 139,
     "medium": 116,
     "hard": 15
   },
@@ -16,7 +16,7 @@
   },
   "acceptanceRate": 88.3,
   "streak": 62,
-  "activeDays": 176,
+  "activeDays": 177,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -193,9 +193,15 @@
     "2026-12-25": 1,
     "2026-12-26": 1,
     "2026-12-27": 1,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2026-12-29": 1
   },
   "recent": [
+    {
+      "title": "Same Tree",
+      "slug": "same-tree",
+      "timestamp": 1798578598
+    },
     {
       "title": "Count the Number of Computer Unlocking Permutations",
       "slug": "count-the-number-of-computer-unlocking-permutations",
@@ -230,17 +236,12 @@
       "title": "Kth Smallest Element in a Sorted Matrix",
       "slug": "kth-smallest-element-in-a-sorted-matrix",
       "timestamp": 1797949424
-    },
-    {
-      "title": "Three Divisors",
-      "slug": "three-divisors",
-      "timestamp": 1797878371
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 192
+      "solved": 193
     },
     {
       "name": "MySQL",
