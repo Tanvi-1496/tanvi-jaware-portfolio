@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-30T23:27:43.068Z",
+  "fetchedAt": "2026-12-31T19:49:08.850Z",
   "username": "Tanvi_1496",
-  "ranking": 617761,
+  "ranking": 614869,
   "solved": {
-    "all": 271,
+    "all": 272,
     "easy": 139,
-    "medium": 117,
+    "medium": 118,
     "hard": 15
   },
   "totals": {
@@ -14,9 +14,9 @@
     "medium": 2168,
     "hard": 1006
   },
-  "acceptanceRate": 88.3,
+  "acceptanceRate": 88.4,
   "streak": 62,
-  "activeDays": 178,
+  "activeDays": 179,
   "calendar": {
     "2026-02-11": 1,
     "2026-02-13": 3,
@@ -195,9 +195,15 @@
     "2026-12-27": 1,
     "2026-12-28": 1,
     "2026-12-29": 1,
-    "2026-12-30": 1
+    "2026-12-30": 1,
+    "2026-12-31": 1
   },
   "recent": [
+    {
+      "title": "Subsets",
+      "slug": "subsets",
+      "timestamp": 1798737088
+    },
     {
       "title": "Design Twitter",
       "slug": "design-twitter",
@@ -232,17 +238,12 @@
       "title": "Search in Rotated Sorted Array II",
       "slug": "search-in-rotated-sorted-array-ii",
       "timestamp": 1798122842
-    },
-    {
-      "title": "Perfect Number",
-      "slug": "perfect-number",
-      "timestamp": 1797961874
     }
   ],
   "languages": [
     {
       "name": "Java",
-      "solved": 194
+      "solved": 195
     },
     {
       "name": "MySQL",
